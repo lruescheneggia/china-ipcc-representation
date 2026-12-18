@@ -1,0 +1,1061 @@
+{
+  "Government": {
+    "all": {
+      "n": 182,
+      "topics": {
+        "Physical climate science": 22,
+        "Scientific methodology": 20,
+        "Editorial": 16,
+        "Other / insufficient context": 17,
+        "Knowledge inclusion": 2,
+        "Adaptation": 5,
+        "Mitigation": 46,
+        "Institutional procedure": 11,
+        "Vulnerability and impacts": 5,
+        "Finance": 7,
+        "Equity": 8,
+        "Technology": 19,
+        "Development": 4
+      },
+      "justification_counts": {
+        "J: Scientific": 89,
+        "J: Methodological": 23,
+        "J: Epistemic uncertainty": 38,
+        "J: Procedural": 109,
+        "J: Developmental": 17,
+        "J: Political or normative": 9,
+        "J: Communicative": 69,
+        "J: Unspecified": 5
+      },
+      "justification_percent": {
+        "J: Scientific": 48.9,
+        "J: Methodological": 12.6,
+        "J: Epistemic uncertainty": 20.9,
+        "J: Procedural": 59.9,
+        "J: Developmental": 9.3,
+        "J: Political or normative": 4.9,
+        "J: Communicative": 37.9,
+        "J: Unspecified": 2.7
+      },
+      "priority_comments": 68,
+      "priority_comments_percent": 37.4,
+      "priority_comments_excluding_P09": 49,
+      "priority_comments_excluding_P09_percent": 26.9,
+      "assignments": 108,
+      "priority_by_direction": {
+        "P01": {
+          "Advances": 8,
+          "Qualifies": 1
+        },
+        "P02": {
+          "Advances": 15,
+          "Qualifies": 3
+        },
+        "P03": {
+          "Advances": 4,
+          "Qualifies": 1
+        },
+        "P04": {
+          "Advances": 8,
+          "Qualifies": 3
+        },
+        "P05": {
+          "Advances": 8,
+          "Qualifies": 1
+        },
+        "P06": {
+          "Qualifies": 1,
+          "Advances": 3
+        },
+        "P07": {
+          "Advances": 6,
+          "Qualifies": 1
+        },
+        "P08": {
+          "Qualifies": 1
+        },
+        "P09": {
+          "Qualifies": 24,
+          "Advances": 5
+        },
+        "P10": {
+          "Qualifies": 1
+        },
+        "P11": {
+          "Qualifies": 3,
+          "Advances": 1
+        },
+        "P12": {
+          "Advances": 6,
+          "Qualifies": 4
+        }
+      },
+      "responses": {
+        "Unavailable": 155,
+        "Accepted": 8,
+        "Partially accepted": 3,
+        "Generic revision": 15,
+        "Rejected": 1
+      },
+      "author_reported_change": {
+        "Unavailable": 155,
+        "Yes": 25,
+        "Unclear": 2
+      }
+    },
+    "exclude_known_umbrella": {
+      "n": 179,
+      "topics": {
+        "Physical climate science": 22,
+        "Scientific methodology": 20,
+        "Editorial": 16,
+        "Other / insufficient context": 17,
+        "Knowledge inclusion": 2,
+        "Adaptation": 5,
+        "Mitigation": 46,
+        "Institutional procedure": 9,
+        "Vulnerability and impacts": 5,
+        "Finance": 7,
+        "Equity": 7,
+        "Technology": 19,
+        "Development": 4
+      },
+      "justification_counts": {
+        "J: Scientific": 86,
+        "J: Methodological": 20,
+        "J: Epistemic uncertainty": 36,
+        "J: Procedural": 106,
+        "J: Developmental": 15,
+        "J: Political or normative": 7,
+        "J: Communicative": 66,
+        "J: Unspecified": 5
+      },
+      "justification_percent": {
+        "J: Scientific": 48.0,
+        "J: Methodological": 11.2,
+        "J: Epistemic uncertainty": 20.1,
+        "J: Procedural": 59.2,
+        "J: Developmental": 8.4,
+        "J: Political or normative": 3.9,
+        "J: Communicative": 36.9,
+        "J: Unspecified": 2.8
+      },
+      "priority_comments": 65,
+      "priority_comments_percent": 36.3,
+      "priority_comments_excluding_P09": 47,
+      "priority_comments_excluding_P09_percent": 26.3,
+      "assignments": 96,
+      "priority_by_direction": {
+        "P01": {
+          "Advances": 6,
+          "Qualifies": 1
+        },
+        "P02": {
+          "Advances": 13,
+          "Qualifies": 3
+        },
+        "P03": {
+          "Advances": 3,
+          "Qualifies": 1
+        },
+        "P04": {
+          "Advances": 7,
+          "Qualifies": 3
+        },
+        "P05": {
+          "Advances": 7,
+          "Qualifies": 1
+        },
+        "P06": {
+          "Qualifies": 1,
+          "Advances": 2
+        },
+        "P07": {
+          "Advances": 6,
+          "Qualifies": 1
+        },
+        "P08": {
+          "Qualifies": 1
+        },
+        "P09": {
+          "Qualifies": 21,
+          "Advances": 5
+        },
+        "P10": {
+          "Qualifies": 1
+        },
+        "P11": {
+          "Qualifies": 3,
+          "Advances": 1
+        },
+        "P12": {
+          "Advances": 5,
+          "Qualifies": 4
+        }
+      },
+      "responses": {
+        "Unavailable": 152,
+        "Accepted": 8,
+        "Partially accepted": 3,
+        "Generic revision": 15,
+        "Rejected": 1
+      },
+      "author_reported_change": {
+        "Unavailable": 152,
+        "Yes": 25,
+        "Unclear": 2
+      }
+    },
+    "by_source": {
+      "WGI-F": {
+        "n": 47,
+        "topics": {
+          "Physical climate science": 22,
+          "Scientific methodology": 9,
+          "Editorial": 9,
+          "Other / insufficient context": 1,
+          "Knowledge inclusion": 2,
+          "Adaptation": 2,
+          "Mitigation": 1,
+          "Institutional procedure": 1
+        },
+        "justification_counts": {
+          "J: Scientific": 15,
+          "J: Methodological": 8,
+          "J: Epistemic uncertainty": 6,
+          "J: Procedural": 18,
+          "J: Developmental": 0,
+          "J: Political or normative": 1,
+          "J: Communicative": 29,
+          "J: Unspecified": 3
+        },
+        "justification_percent": {
+          "J: Scientific": 31.9,
+          "J: Methodological": 17.0,
+          "J: Epistemic uncertainty": 12.8,
+          "J: Procedural": 38.3,
+          "J: Developmental": 0.0,
+          "J: Political or normative": 2.1,
+          "J: Communicative": 61.7,
+          "J: Unspecified": 6.4
+        },
+        "priority_comments": 8,
+        "priority_comments_percent": 17.0,
+        "priority_comments_excluding_P09": 4,
+        "priority_comments_excluding_P09_percent": 8.5,
+        "assignments": 8,
+        "priority_by_direction": {
+          "P07": {
+            "Advances": 2
+          },
+          "P09": {
+            "Qualifies": 3,
+            "Advances": 1
+          },
+          "P11": {
+            "Qualifies": 1,
+            "Advances": 1
+          }
+        },
+        "responses": {
+          "Unavailable": 47
+        },
+        "author_reported_change": {
+          "Unavailable": 47
+        }
+      },
+      "WGII-I": {
+        "n": 16,
+        "topics": {
+          "Editorial": 3,
+          "Institutional procedure": 4,
+          "Scientific methodology": 1,
+          "Vulnerability and impacts": 5,
+          "Adaptation": 2,
+          "Finance": 1
+        },
+        "justification_counts": {
+          "J: Scientific": 4,
+          "J: Methodological": 0,
+          "J: Epistemic uncertainty": 2,
+          "J: Procedural": 10,
+          "J: Developmental": 0,
+          "J: Political or normative": 2,
+          "J: Communicative": 8,
+          "J: Unspecified": 0
+        },
+        "justification_percent": {
+          "J: Scientific": 25.0,
+          "J: Methodological": 0.0,
+          "J: Epistemic uncertainty": 12.5,
+          "J: Procedural": 62.5,
+          "J: Developmental": 0.0,
+          "J: Political or normative": 12.5,
+          "J: Communicative": 50.0,
+          "J: Unspecified": 0.0
+        },
+        "priority_comments": 5,
+        "priority_comments_percent": 31.2,
+        "priority_comments_excluding_P09": 5,
+        "priority_comments_excluding_P09_percent": 31.2,
+        "assignments": 6,
+        "priority_by_direction": {
+          "P04": {
+            "Advances": 1
+          },
+          "P07": {
+            "Advances": 3,
+            "Qualifies": 1
+          },
+          "P08": {
+            "Qualifies": 1
+          }
+        },
+        "responses": {
+          "Accepted": 8,
+          "Partially accepted": 3,
+          "Generic revision": 4,
+          "Rejected": 1
+        },
+        "author_reported_change": {
+          "Yes": 15,
+          "Unclear": 1
+        }
+      },
+      "WGIII-F": {
+        "n": 108,
+        "topics": {
+          "Institutional procedure": 6,
+          "Mitigation": 40,
+          "Development": 4,
+          "Editorial": 3,
+          "Other / insufficient context": 16,
+          "Scientific methodology": 9,
+          "Equity": 6,
+          "Technology": 17,
+          "Finance": 6,
+          "Adaptation": 1
+        },
+        "justification_counts": {
+          "J: Scientific": 67,
+          "J: Methodological": 15,
+          "J: Epistemic uncertainty": 30,
+          "J: Procedural": 76,
+          "J: Developmental": 14,
+          "J: Political or normative": 5,
+          "J: Communicative": 27,
+          "J: Unspecified": 0
+        },
+        "justification_percent": {
+          "J: Scientific": 62.0,
+          "J: Methodological": 13.9,
+          "J: Epistemic uncertainty": 27.8,
+          "J: Procedural": 70.4,
+          "J: Developmental": 13.0,
+          "J: Political or normative": 4.6,
+          "J: Communicative": 25.0,
+          "J: Unspecified": 0.0
+        },
+        "priority_comments": 46,
+        "priority_comments_percent": 42.6,
+        "priority_comments_excluding_P09": 34,
+        "priority_comments_excluding_P09_percent": 31.5,
+        "assignments": 83,
+        "priority_by_direction": {
+          "P01": {
+            "Advances": 8,
+            "Qualifies": 1
+          },
+          "P02": {
+            "Advances": 11,
+            "Qualifies": 3
+          },
+          "P03": {
+            "Advances": 4,
+            "Qualifies": 1
+          },
+          "P04": {
+            "Advances": 7,
+            "Qualifies": 3
+          },
+          "P05": {
+            "Advances": 6,
+            "Qualifies": 1
+          },
+          "P06": {
+            "Qualifies": 1,
+            "Advances": 3
+          },
+          "P07": {
+            "Advances": 1
+          },
+          "P09": {
+            "Advances": 1,
+            "Qualifies": 19
+          },
+          "P10": {
+            "Qualifies": 1
+          },
+          "P11": {
+            "Qualifies": 2
+          },
+          "P12": {
+            "Advances": 6,
+            "Qualifies": 4
+          }
+        },
+        "responses": {
+          "Unavailable": 108
+        },
+        "author_reported_change": {
+          "Unavailable": 108
+        }
+      },
+      "WGIII-I": {
+        "n": 11,
+        "topics": {
+          "Mitigation": 5,
+          "Equity": 2,
+          "Scientific methodology": 1,
+          "Editorial": 1,
+          "Technology": 2
+        },
+        "justification_counts": {
+          "J: Scientific": 3,
+          "J: Methodological": 0,
+          "J: Epistemic uncertainty": 0,
+          "J: Procedural": 5,
+          "J: Developmental": 3,
+          "J: Political or normative": 1,
+          "J: Communicative": 5,
+          "J: Unspecified": 2
+        },
+        "justification_percent": {
+          "J: Scientific": 27.3,
+          "J: Methodological": 0.0,
+          "J: Epistemic uncertainty": 0.0,
+          "J: Procedural": 45.5,
+          "J: Developmental": 27.3,
+          "J: Political or normative": 9.1,
+          "J: Communicative": 45.5,
+          "J: Unspecified": 18.2
+        },
+        "priority_comments": 9,
+        "priority_comments_percent": 81.8,
+        "priority_comments_excluding_P09": 6,
+        "priority_comments_excluding_P09_percent": 54.5,
+        "assignments": 11,
+        "priority_by_direction": {
+          "P02": {
+            "Advances": 4
+          },
+          "P05": {
+            "Advances": 2
+          },
+          "P09": {
+            "Qualifies": 2,
+            "Advances": 3
+          }
+        },
+        "responses": {
+          "Generic revision": 11
+        },
+        "author_reported_change": {
+          "Yes": 10,
+          "Unclear": 1
+        }
+      }
+    }
+  },
+  "Individual reviewer": {
+    "all": {
+      "n": 223,
+      "topics": {
+        "Editorial": 34,
+        "Institutional procedure": 9,
+        "Knowledge inclusion": 5,
+        "Physical climate science": 57,
+        "Scientific methodology": 22,
+        "Other / insufficient context": 4,
+        "Adaptation": 18,
+        "Vulnerability and impacts": 39,
+        "Development": 2,
+        "Mitigation": 27,
+        "Technology": 5,
+        "Equity": 1
+      },
+      "justification_counts": {
+        "J: Scientific": 104,
+        "J: Methodological": 20,
+        "J: Epistemic uncertainty": 27,
+        "J: Procedural": 69,
+        "J: Developmental": 8,
+        "J: Political or normative": 5,
+        "J: Communicative": 69,
+        "J: Unspecified": 39
+      },
+      "justification_percent": {
+        "J: Scientific": 46.6,
+        "J: Methodological": 9.0,
+        "J: Epistemic uncertainty": 12.1,
+        "J: Procedural": 30.9,
+        "J: Developmental": 3.6,
+        "J: Political or normative": 2.2,
+        "J: Communicative": 30.9,
+        "J: Unspecified": 17.5
+      },
+      "priority_comments": 55,
+      "priority_comments_percent": 24.7,
+      "priority_comments_excluding_P09": 44,
+      "priority_comments_excluding_P09_percent": 19.7,
+      "assignments": 64,
+      "priority_by_direction": {
+        "P02": {
+          "Advances": 3,
+          "Qualifies": 1
+        },
+        "P03": {
+          "Advances": 5
+        },
+        "P06": {
+          "Advances": 2
+        },
+        "P07": {
+          "Advances": 13,
+          "Qualifies": 7
+        },
+        "P08": {
+          "Advances": 2,
+          "Qualifies": 1
+        },
+        "P09": {
+          "Qualifies": 5,
+          "Advances": 7
+        },
+        "P10": {
+          "Advances": 2,
+          "Qualifies": 2
+        },
+        "P11": {
+          "Advances": 9,
+          "Qualifies": 1
+        },
+        "P12": {
+          "Qualifies": 4
+        }
+      },
+      "responses": {
+        "Accepted": 42,
+        "Rejected": 22,
+        "Not applicable": 46,
+        "Generic revision": 73,
+        "Partially accepted": 28,
+        "Cross-reference": 4,
+        "Indeterminate": 3,
+        "Acknowledged": 4,
+        "Clarified": 1
+      },
+      "author_reported_change": {
+        "Yes": 186,
+        "No": 17,
+        "Unclear": 20
+      }
+    },
+    "exclude_known_umbrella": {
+      "n": 223,
+      "topics": {
+        "Editorial": 34,
+        "Institutional procedure": 9,
+        "Knowledge inclusion": 5,
+        "Physical climate science": 57,
+        "Scientific methodology": 22,
+        "Other / insufficient context": 4,
+        "Adaptation": 18,
+        "Vulnerability and impacts": 39,
+        "Development": 2,
+        "Mitigation": 27,
+        "Technology": 5,
+        "Equity": 1
+      },
+      "justification_counts": {
+        "J: Scientific": 104,
+        "J: Methodological": 20,
+        "J: Epistemic uncertainty": 27,
+        "J: Procedural": 69,
+        "J: Developmental": 8,
+        "J: Political or normative": 5,
+        "J: Communicative": 69,
+        "J: Unspecified": 39
+      },
+      "justification_percent": {
+        "J: Scientific": 46.6,
+        "J: Methodological": 9.0,
+        "J: Epistemic uncertainty": 12.1,
+        "J: Procedural": 30.9,
+        "J: Developmental": 3.6,
+        "J: Political or normative": 2.2,
+        "J: Communicative": 30.9,
+        "J: Unspecified": 17.5
+      },
+      "priority_comments": 55,
+      "priority_comments_percent": 24.7,
+      "priority_comments_excluding_P09": 44,
+      "priority_comments_excluding_P09_percent": 19.7,
+      "assignments": 64,
+      "priority_by_direction": {
+        "P02": {
+          "Advances": 3,
+          "Qualifies": 1
+        },
+        "P03": {
+          "Advances": 5
+        },
+        "P06": {
+          "Advances": 2
+        },
+        "P07": {
+          "Advances": 13,
+          "Qualifies": 7
+        },
+        "P08": {
+          "Advances": 2,
+          "Qualifies": 1
+        },
+        "P09": {
+          "Qualifies": 5,
+          "Advances": 7
+        },
+        "P10": {
+          "Advances": 2,
+          "Qualifies": 2
+        },
+        "P11": {
+          "Advances": 9,
+          "Qualifies": 1
+        },
+        "P12": {
+          "Qualifies": 4
+        }
+      },
+      "responses": {
+        "Accepted": 42,
+        "Rejected": 22,
+        "Not applicable": 46,
+        "Generic revision": 73,
+        "Partially accepted": 28,
+        "Cross-reference": 4,
+        "Indeterminate": 3,
+        "Acknowledged": 4,
+        "Clarified": 1
+      },
+      "author_reported_change": {
+        "Yes": 186,
+        "No": 17,
+        "Unclear": 20
+      }
+    },
+    "by_source": {
+      "WGI-I": {
+        "n": 97,
+        "topics": {
+          "Editorial": 15,
+          "Institutional procedure": 3,
+          "Knowledge inclusion": 3,
+          "Physical climate science": 57,
+          "Scientific methodology": 13,
+          "Other / insufficient context": 3,
+          "Adaptation": 3
+        },
+        "justification_counts": {
+          "J: Scientific": 48,
+          "J: Methodological": 8,
+          "J: Epistemic uncertainty": 9,
+          "J: Procedural": 32,
+          "J: Developmental": 0,
+          "J: Political or normative": 0,
+          "J: Communicative": 32,
+          "J: Unspecified": 21
+        },
+        "justification_percent": {
+          "J: Scientific": 49.5,
+          "J: Methodological": 8.2,
+          "J: Epistemic uncertainty": 9.3,
+          "J: Procedural": 33.0,
+          "J: Developmental": 0.0,
+          "J: Political or normative": 0.0,
+          "J: Communicative": 33.0,
+          "J: Unspecified": 21.6
+        },
+        "priority_comments": 11,
+        "priority_comments_percent": 11.3,
+        "priority_comments_excluding_P09": 8,
+        "priority_comments_excluding_P09_percent": 8.2,
+        "assignments": 12,
+        "priority_by_direction": {
+          "P07": {
+            "Advances": 4
+          },
+          "P08": {
+            "Advances": 1
+          },
+          "P09": {
+            "Qualifies": 3
+          },
+          "P11": {
+            "Advances": 4
+          }
+        },
+        "responses": {
+          "Accepted": 23,
+          "Rejected": 15,
+          "Not applicable": 31,
+          "Generic revision": 10,
+          "Partially accepted": 13,
+          "Cross-reference": 4,
+          "Indeterminate": 1
+        },
+        "author_reported_change": {
+          "Yes": 75,
+          "No": 14,
+          "Unclear": 8
+        }
+      },
+      "WGII-I": {
+        "n": 80,
+        "topics": {
+          "Editorial": 14,
+          "Vulnerability and impacts": 39,
+          "Adaptation": 14,
+          "Development": 1,
+          "Other / insufficient context": 1,
+          "Mitigation": 1,
+          "Institutional procedure": 4,
+          "Scientific methodology": 4,
+          "Knowledge inclusion": 2
+        },
+        "justification_counts": {
+          "J: Scientific": 25,
+          "J: Methodological": 9,
+          "J: Epistemic uncertainty": 15,
+          "J: Procedural": 21,
+          "J: Developmental": 3,
+          "J: Political or normative": 1,
+          "J: Communicative": 23,
+          "J: Unspecified": 18
+        },
+        "justification_percent": {
+          "J: Scientific": 31.2,
+          "J: Methodological": 11.2,
+          "J: Epistemic uncertainty": 18.8,
+          "J: Procedural": 26.2,
+          "J: Developmental": 3.8,
+          "J: Political or normative": 1.2,
+          "J: Communicative": 28.7,
+          "J: Unspecified": 22.5
+        },
+        "priority_comments": 29,
+        "priority_comments_percent": 36.2,
+        "priority_comments_excluding_P09": 26,
+        "priority_comments_excluding_P09_percent": 32.5,
+        "assignments": 33,
+        "priority_by_direction": {
+          "P03": {
+            "Advances": 2
+          },
+          "P06": {
+            "Advances": 1
+          },
+          "P07": {
+            "Advances": 8,
+            "Qualifies": 7
+          },
+          "P08": {
+            "Advances": 1,
+            "Qualifies": 1
+          },
+          "P09": {
+            "Advances": 1,
+            "Qualifies": 2
+          },
+          "P10": {
+            "Advances": 2,
+            "Qualifies": 2
+          },
+          "P11": {
+            "Advances": 5,
+            "Qualifies": 1
+          }
+        },
+        "responses": {
+          "Generic revision": 25,
+          "Acknowledged": 1,
+          "Accepted": 16,
+          "Partially accepted": 13,
+          "Clarified": 1,
+          "Not applicable": 15,
+          "Rejected": 7,
+          "Indeterminate": 2
+        },
+        "author_reported_change": {
+          "Yes": 69,
+          "Unclear": 8,
+          "No": 3
+        }
+      },
+      "WGIII-I": {
+        "n": 46,
+        "topics": {
+          "Editorial": 5,
+          "Mitigation": 26,
+          "Scientific methodology": 5,
+          "Technology": 5,
+          "Development": 1,
+          "Adaptation": 1,
+          "Institutional procedure": 2,
+          "Equity": 1
+        },
+        "justification_counts": {
+          "J: Scientific": 31,
+          "J: Methodological": 3,
+          "J: Epistemic uncertainty": 3,
+          "J: Procedural": 16,
+          "J: Developmental": 5,
+          "J: Political or normative": 4,
+          "J: Communicative": 14,
+          "J: Unspecified": 0
+        },
+        "justification_percent": {
+          "J: Scientific": 67.4,
+          "J: Methodological": 6.5,
+          "J: Epistemic uncertainty": 6.5,
+          "J: Procedural": 34.8,
+          "J: Developmental": 10.9,
+          "J: Political or normative": 8.7,
+          "J: Communicative": 30.4,
+          "J: Unspecified": 0.0
+        },
+        "priority_comments": 15,
+        "priority_comments_percent": 32.6,
+        "priority_comments_excluding_P09": 10,
+        "priority_comments_excluding_P09_percent": 21.7,
+        "assignments": 19,
+        "priority_by_direction": {
+          "P02": {
+            "Advances": 3,
+            "Qualifies": 1
+          },
+          "P03": {
+            "Advances": 3
+          },
+          "P06": {
+            "Advances": 1
+          },
+          "P07": {
+            "Advances": 1
+          },
+          "P09": {
+            "Advances": 6
+          },
+          "P12": {
+            "Qualifies": 4
+          }
+        },
+        "responses": {
+          "Acknowledged": 3,
+          "Generic revision": 38,
+          "Partially accepted": 2,
+          "Accepted": 3
+        },
+        "author_reported_change": {
+          "Unclear": 4,
+          "Yes": 42
+        }
+      }
+    }
+  },
+  "overall": {
+    "n": 405,
+    "topics": {
+      "Editorial": 50,
+      "Institutional procedure": 20,
+      "Knowledge inclusion": 7,
+      "Physical climate science": 79,
+      "Scientific methodology": 42,
+      "Other / insufficient context": 21,
+      "Adaptation": 23,
+      "Mitigation": 73,
+      "Vulnerability and impacts": 44,
+      "Development": 6,
+      "Finance": 7,
+      "Equity": 9,
+      "Technology": 24
+    },
+    "justification_counts": {
+      "J: Scientific": 193,
+      "J: Methodological": 43,
+      "J: Epistemic uncertainty": 65,
+      "J: Procedural": 178,
+      "J: Developmental": 25,
+      "J: Political or normative": 14,
+      "J: Communicative": 138,
+      "J: Unspecified": 44
+    },
+    "justification_percent": {
+      "J: Scientific": 47.7,
+      "J: Methodological": 10.6,
+      "J: Epistemic uncertainty": 16.0,
+      "J: Procedural": 44.0,
+      "J: Developmental": 6.2,
+      "J: Political or normative": 3.5,
+      "J: Communicative": 34.1,
+      "J: Unspecified": 10.9
+    },
+    "priority_comments": 123,
+    "priority_comments_percent": 30.4,
+    "priority_comments_excluding_P09": 93,
+    "priority_comments_excluding_P09_percent": 23.0,
+    "assignments": 172,
+    "priority_by_direction": {
+      "P01": {
+        "Advances": 8,
+        "Qualifies": 1
+      },
+      "P02": {
+        "Advances": 18,
+        "Qualifies": 4
+      },
+      "P03": {
+        "Advances": 9,
+        "Qualifies": 1
+      },
+      "P04": {
+        "Advances": 8,
+        "Qualifies": 3
+      },
+      "P05": {
+        "Advances": 8,
+        "Qualifies": 1
+      },
+      "P06": {
+        "Advances": 5,
+        "Qualifies": 1
+      },
+      "P07": {
+        "Advances": 19,
+        "Qualifies": 8
+      },
+      "P08": {
+        "Advances": 2,
+        "Qualifies": 2
+      },
+      "P09": {
+        "Qualifies": 29,
+        "Advances": 12
+      },
+      "P10": {
+        "Advances": 2,
+        "Qualifies": 3
+      },
+      "P11": {
+        "Advances": 10,
+        "Qualifies": 4
+      },
+      "P12": {
+        "Qualifies": 8,
+        "Advances": 6
+      }
+    },
+    "responses": {
+      "Accepted": 50,
+      "Rejected": 23,
+      "Not applicable": 46,
+      "Generic revision": 88,
+      "Partially accepted": 31,
+      "Cross-reference": 4,
+      "Indeterminate": 3,
+      "Unavailable": 155,
+      "Acknowledged": 4,
+      "Clarified": 1
+    },
+    "author_reported_change": {
+      "Yes": 211,
+      "No": 17,
+      "Unclear": 22,
+      "Unavailable": 155
+    }
+  },
+  "known_umbrella_excluded": [
+    "WGI-F-419-r3024",
+    "WGIII-F-552-r4871",
+    "WGIII-F-604-r709"
+  ],
+  "plenary_index": {
+    "SR15": {
+      "indexed_rows": 8,
+      "all_episode_labels": 8,
+      "priority_rows": 3,
+      "roles": {
+        "Support": 2,
+        "Joint query": 1,
+        "Joint observation": 1,
+        "Proposal": 2,
+        "Opposition": 1,
+        "Query": 1
+      }
+    },
+    "WGI": {
+      "indexed_rows": 23,
+      "all_episode_labels": 22,
+      "priority_rows": 4,
+      "roles": {
+        "Joint position": 1,
+        "Proposal": 7,
+        "Opposition": 1,
+        "Observation": 1,
+        "Joint proposal": 2,
+        "Support": 3,
+        "Joint query": 3,
+        "Query": 3,
+        "Joint opposition": 1,
+        "Follow-up": 1
+      }
+    },
+    "WGII": {
+      "indexed_rows": 23,
+      "all_episode_labels": 18,
+      "priority_rows": 15,
+      "roles": {
+        "Support": 2,
+        "Observation": 1,
+        "Joint observation": 1,
+        "Proposal": 8,
+        "Follow-up": 3,
+        "Context only": 1,
+        "Accommodation": 1,
+        "Opposition": 1,
+        "Query": 1,
+        "Joint position": 2,
+        "Joint proposal": 1,
+        "Joint query": 1
+      }
+    },
+    "WGIII": {
+      "indexed_rows": 52,
+      "all_episode_labels": 48,
+      "priority_rows": 32,
+      "roles": {
+        "Support": 12,
+        "Joint opposition": 5,
+        "Observation": 5,
+        "Proposal": 14,
+        "Query": 3,
+        "Joint query": 3,
+        "Joint position": 3,
+        "Joint proposal": 3,
+        "Follow-up": 2,
+        "Opposition": 1,
+        "Closing remarks": 1
+      }
+    }
+  }
+}

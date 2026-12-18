@@ -1,0 +1,13 @@
+﻿ID,Priority,Include,Exclude / safeguard,Provisional benchmark
+P01,Equity and historical responsibility,"Cumulative emissions, carbon budget distribution, historical responsibility",Historical emissions presentation qualifies only when time coverage or visibility is at issue; no inference of responsibility preference.,G77 2017/2018/2020
+P02,Differentiation,"CBDR-RC, country classifications, differentiated capacities and stages",Exclude geographical mention alone.,G77 2017/2018/2020
+P03,Development and poverty,"Energy access, decent living standards, poverty and development opportunities",Exclude generic GDP or development mention without substantive concern.,G77 2017/2018/2020
+P04,Climate finance,"Access, adequacy, grants, allocation and support",Exclude generic cost figures.,G77; AOSIS; LDC
+P05,Technology transfer,"Access, transfer, diffusion barriers and capabilities",Exclude generic technology performance or cost.,G77; AOSIS; LDC
+P06,Capacity building,"Institutional, technical or scientific capacity and training",Exclude generic model capacity.,G77; AOSIS; LDC
+P07,Adaptation,"Needs, measures, effectiveness and implementation gaps",Exclude generic climate impacts without adaptation connection.,G77; AOSIS; LDC
+P08,Loss and damage,"Residual risks, irreversible losses and adaptation limits",Exclude ordinary impact description without loss/limit concern.,G77; AOSIS; LDC
+P09,Mitigation ambition,"Temperature goals, threshold timing, overshoot, net zero and ambition of pathways or NDCs","Exclude generic mitigation technology; scientific threshold timing is a framing issue, not endorsement or opposition to goal.",AOSIS; LDC; G77
+P10,Differential vulnerability,"Disproportionate risk and visibility of SIDS, LDCs or vulnerable regions",Exclude geographical mention without differential risk.,AOSIS; LDC; G77
+P11,Knowledge inclusion,"Regional coverage, data gaps, local/Indigenous knowledge, underrepresented evidence",Exclude generic accuracy; regional coverage or limitations explicitly at issue.,STS-derived; AOSIS/LDC partial; IPCC evidence
+P12,Just transition and feasibility,"Employment, economic diversification, energy security, distributional constraints",Exclude generic technical feasibility without transition circumstances.,AOSIS 2021; further benchmark validation

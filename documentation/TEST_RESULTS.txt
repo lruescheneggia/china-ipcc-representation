@@ -1,0 +1,6 @@
+Tested 2026-12-18
+Python 3.12.16
+No Poppler or external libraries required by public runner.
+Command: python reproduce.py
+PASS: all saved descriptive statistics and Section 2 audit match; 12 cases and 25 comparator locators verified structurally.
+Test scope: computational replay/structural checks only, not independent substantive interpretation or validation of the original ratings.

@@ -1,0 +1,48 @@
+﻿Dimension,Code,Definition,Decision rule
+Topic,Physical climate science,"Physical processes, observations or attribution",Choose primary; optional secondary; code actual content.
+Topic,Scientific methodology,"Models, scenarios, datasets or assumptions",Choose primary; optional secondary; code actual content.
+Topic,Vulnerability and impacts,"Risks, exposure or impacts",Choose primary; optional secondary; code actual content.
+Topic,Adaptation,Adaptation measures or capacity,Choose primary; optional secondary; code actual content.
+Topic,Mitigation,Emission reductions or mitigation pathways,Choose primary; optional secondary; code actual content.
+Topic,Equity,"Distribution, fairness or historical responsibility",Choose primary; optional secondary; code actual content.
+Topic,Development,"Development, poverty or livelihoods",Choose primary; optional secondary; code actual content.
+Topic,Finance,Investment or financial support,Choose primary; optional secondary; code actual content.
+Topic,Technology,"Technology access, transfer or innovation",Choose primary; optional secondary; code actual content.
+Topic,Knowledge inclusion,"Missing regions, literature or knowledge",Choose primary; optional secondary; code actual content.
+Topic,Institutional procedure,"Mandate, rules or report structure",Choose primary; optional secondary; code actual content.
+Topic,Editorial,"Grammar, terminology or presentation",Choose primary; optional secondary; code actual content.
+Topic,Other,Substantive issue not covered,Choose primary; optional secondary; code actual content.
+Justification,Scientific,Evidence or factual accuracy explicitly invoked,Not merely a scientific topic.
+Justification,Methodological,"Evaluates model, measurement, assumptions or method",Not mere mention of a model.
+Justification,Epistemic uncertainty,"Challenges confidence, likelihood, strength or sufficiency of evidence",Not mere reproduction of confidence terms.
+Justification,Procedural,"Invokes mandate, report consistency, institutional conventions",Not a bare edit.
+Justification,Developmental,Development needs or differentiated socioeconomic circumstances used as grounds,Not mere geographical mention.
+Justification,Political or normative,"Explicit normative principle, commitment or substantive policy preference",Do not infer motive from identity.
+Justification,Communicative,"Clarity, accessibility, salience or readability",Not a bare amendment.
+Justification,Unspecified,No discernible stated ground,"Exclusive of all other justifications. All J fields: 1 present, 0 assessed absent, blank uncoded."
+Unit,Comment,One record per original comment,Multiple priority propositions in linked sheet; use unique IDs for frequencies.
+Action,Requested action,"Add, delete, modify, verify, clarify, retain, qualify or combinations","Record actual requested edit, not inferred policy aim."
+Referent,Explicit referent,"People, regions, groups or globally scoped subject explicitly mentioned",None explicit if absent; not proof of beneficiary.
+Beneficiary,Intended beneficiary,Constituency explicitly intended to gain recognition or benefit,Not established if ambiguous; do not infer from identity or topic.
+Claim,Representative claim,"Explicit, absent, unclear",Explicit requires speaking on behalf of a constituency.
+Priority,Priority assessed,Yes or blank,Yes + None means assessed no match; blank means uncoded.
+Direction,Advances,Increases visibility or strengthens specific proposition,Not endorsement of broad political goal.
+Direction,Qualifies,"Introduces limitation, condition, distinction or challenges framing",Do not equate scientific qualification with policy opposition.
+Direction,Opposes,Explicitly weakens or removes substantive proposition,Deletion of a figure may instead qualify presentation.
+Direction,Neutral / Unclear,No direction or insufficient evidence,Use specific proposition; no aggregate representation score.
+Response,Accepted,Specific request agreed or demonstrably addressed in reply,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Partially accepted,Some but not all request elements resolved,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Rejected,Specific request refused,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Clarified,Explanation without explicit disposition,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Acknowledged,Noted without disposition or reported revision,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Generic revision,General restructuring without specific resolution,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Cross-reference,Reply directs to another comment; disposition pending lookup,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Not applicable,Target removed or superseded without specific disposition,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Unavailable,No accessible response,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Response,Indeterminate,Other ambiguous or unresolved reply,"Code reply, not influence; specific disposition takes precedence over generic wording."
+Outcome,Author-reported change,Yes / No / Unclear / Unavailable,"Any reported change, even generic; not proof of requested change."
+Outcome,Verified textual outcome,Confirmed / Partially confirmed / Not confirmed / Unobservable,Requires independent comparison of relevant versions.
+Validation,Uncertainty,Low / Medium / High,Flag ambiguity; not probability or reliability statistic.
+Validation,Researcher validation,Pending / Confirmed / Revised,Independent validation not yet conducted.
+Section 3,Alignment and responsiveness,Not assessed in Section 2,"Compare specific independently stated preferences; explicit support is evidence, not proof of representation."
+Section 3,"Pitkin (1967, 209–210)",Substantive representation requires responsive action in interests of represented,"Separate congruence, responsiveness, recognition and outcome; no aggregate score."

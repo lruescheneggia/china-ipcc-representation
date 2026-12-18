@@ -1,0 +1,1036 @@
+﻿Analysis,Category,Scope,Count,Denominator,Percent
+Coverage,Coded comments,All | All,405,405,100.0
+Coverage,At least one priority,All | All,123,405,30.3704
+Primary topic,Physical climate science,All | All,79,405,19.5062
+Primary topic,Scientific methodology,All | All,42,405,10.3704
+Primary topic,Vulnerability and impacts,All | All,44,405,10.8642
+Primary topic,Adaptation,All | All,23,405,5.679
+Primary topic,Mitigation,All | All,73,405,18.0247
+Primary topic,Equity,All | All,9,405,2.2222
+Primary topic,Development,All | All,6,405,1.4815
+Primary topic,Finance,All | All,7,405,1.7284
+Primary topic,Technology,All | All,24,405,5.9259
+Primary topic,Knowledge inclusion,All | All,7,405,1.7284
+Primary topic,Institutional procedure,All | All,20,405,4.9383
+Primary topic,Editorial,All | All,50,405,12.3457
+Primary topic,Other / insufficient context,All | All,21,405,5.1852
+Justification,Scientific,All | All,193,405,47.6543
+Justification,Methodological,All | All,43,405,10.6173
+Justification,Epistemic uncertainty,All | All,65,405,16.0494
+Justification,Procedural,All | All,178,405,43.9506
+Justification,Developmental,All | All,25,405,6.1728
+Justification,Political or normative,All | All,14,405,3.4568
+Justification,Communicative,All | All,138,405,34.0741
+Justification,Unspecified,All | All,44,405,10.8642
+Priority,P01 Equity and historical responsibility,All | All,9,405,2.2222
+Priority,P02 Differentiation,All | All,22,405,5.4321
+Priority,P03 Development and poverty,All | All,10,405,2.4691
+Priority,P04 Climate finance,All | All,11,405,2.716
+Priority,P05 Technology transfer,All | All,9,405,2.2222
+Priority,P06 Capacity building,All | All,6,405,1.4815
+Priority,P07 Adaptation,All | All,27,405,6.6667
+Priority,P08 Loss and damage,All | All,4,405,0.9877
+Priority,P09 Mitigation ambition,All | All,41,405,10.1235
+Priority,P10 Differential vulnerability,All | All,5,405,1.2346
+Priority,P11 Knowledge inclusion,All | All,14,405,3.4568
+Priority,P12 Just transition and feasibility,All | All,14,405,3.4568
+Priority direction,Advances,All | All,107,172,62.2093
+Priority direction,Qualifies,All | All,65,172,37.7907
+Priority direction,Opposes,All | All,0,172,0.0
+Priority direction,Neutral,All | All,0,172,0.0
+Priority direction,Unclear,All | All,0,172,0.0
+Priority direction,Neutral / Unclear,All | All,0,172,0.0
+Response—all comments,Accepted,All | All,50,405,12.3457
+Response—available replies,Accepted,All | All,50,250,20.0
+Response—specific dispositions only,Accepted,All | All,50,104,48.0769
+Response—all comments,Partially accepted,All | All,31,405,7.6543
+Response—available replies,Partially accepted,All | All,31,250,12.4
+Response—specific dispositions only,Partially accepted,All | All,31,104,29.8077
+Response—all comments,Rejected,All | All,23,405,5.679
+Response—available replies,Rejected,All | All,23,250,9.2
+Response—specific dispositions only,Rejected,All | All,23,104,22.1154
+Response—all comments,Clarified,All | All,1,405,0.2469
+Response—available replies,Clarified,All | All,1,250,0.4
+Response—all comments,Acknowledged,All | All,4,405,0.9877
+Response—available replies,Acknowledged,All | All,4,250,1.6
+Response—all comments,Generic revision,All | All,88,405,21.7284
+Response—available replies,Generic revision,All | All,88,250,35.2
+Response—all comments,Cross-reference,All | All,4,405,0.9877
+Response—available replies,Cross-reference,All | All,4,250,1.6
+Response—all comments,Not applicable,All | All,46,405,11.358
+Response—available replies,Not applicable,All | All,46,250,18.4
+Response—all comments,Unavailable,All | All,155,405,38.2716
+Response—all comments,Indeterminate,All | All,3,405,0.7407
+Response—available replies,Indeterminate,All | All,3,250,1.2
+Coding uncertainty,Low,All | All,271,405,66.9136
+Coding uncertainty,Medium,All | All,128,405,31.6049
+Coding uncertainty,High,All | All,6,405,1.4815
+Representative claim,Explicit,All | All,0,405,0.0
+Representative claim,Absent,All | All,405,405,100.0
+Representative claim,Unclear,All | All,0,405,0.0
+Coverage,Coded comments,All | WGI-I,97,97,100.0
+Coverage,At least one priority,All | WGI-I,11,97,11.3402
+Primary topic,Physical climate science,All | WGI-I,57,97,58.7629
+Primary topic,Scientific methodology,All | WGI-I,13,97,13.4021
+Primary topic,Vulnerability and impacts,All | WGI-I,0,97,0.0
+Primary topic,Adaptation,All | WGI-I,3,97,3.0928
+Primary topic,Mitigation,All | WGI-I,0,97,0.0
+Primary topic,Equity,All | WGI-I,0,97,0.0
+Primary topic,Development,All | WGI-I,0,97,0.0
+Primary topic,Finance,All | WGI-I,0,97,0.0
+Primary topic,Technology,All | WGI-I,0,97,0.0
+Primary topic,Knowledge inclusion,All | WGI-I,3,97,3.0928
+Primary topic,Institutional procedure,All | WGI-I,3,97,3.0928
+Primary topic,Editorial,All | WGI-I,15,97,15.4639
+Primary topic,Other / insufficient context,All | WGI-I,3,97,3.0928
+Justification,Scientific,All | WGI-I,48,97,49.4845
+Justification,Methodological,All | WGI-I,8,97,8.2474
+Justification,Epistemic uncertainty,All | WGI-I,9,97,9.2784
+Justification,Procedural,All | WGI-I,32,97,32.9897
+Justification,Developmental,All | WGI-I,0,97,0.0
+Justification,Political or normative,All | WGI-I,0,97,0.0
+Justification,Communicative,All | WGI-I,32,97,32.9897
+Justification,Unspecified,All | WGI-I,21,97,21.6495
+Priority,P01 Equity and historical responsibility,All | WGI-I,0,97,0.0
+Priority,P02 Differentiation,All | WGI-I,0,97,0.0
+Priority,P03 Development and poverty,All | WGI-I,0,97,0.0
+Priority,P04 Climate finance,All | WGI-I,0,97,0.0
+Priority,P05 Technology transfer,All | WGI-I,0,97,0.0
+Priority,P06 Capacity building,All | WGI-I,0,97,0.0
+Priority,P07 Adaptation,All | WGI-I,4,97,4.1237
+Priority,P08 Loss and damage,All | WGI-I,1,97,1.0309
+Priority,P09 Mitigation ambition,All | WGI-I,3,97,3.0928
+Priority,P10 Differential vulnerability,All | WGI-I,0,97,0.0
+Priority,P11 Knowledge inclusion,All | WGI-I,4,97,4.1237
+Priority,P12 Just transition and feasibility,All | WGI-I,0,97,0.0
+Priority direction,Advances,All | WGI-I,9,12,75.0
+Priority direction,Qualifies,All | WGI-I,3,12,25.0
+Priority direction,Opposes,All | WGI-I,0,12,0.0
+Priority direction,Neutral,All | WGI-I,0,12,0.0
+Priority direction,Unclear,All | WGI-I,0,12,0.0
+Priority direction,Neutral / Unclear,All | WGI-I,0,12,0.0
+Response—all comments,Accepted,All | WGI-I,23,97,23.7113
+Response—available replies,Accepted,All | WGI-I,23,97,23.7113
+Response—specific dispositions only,Accepted,All | WGI-I,23,51,45.098
+Response—all comments,Partially accepted,All | WGI-I,13,97,13.4021
+Response—available replies,Partially accepted,All | WGI-I,13,97,13.4021
+Response—specific dispositions only,Partially accepted,All | WGI-I,13,51,25.4902
+Response—all comments,Rejected,All | WGI-I,15,97,15.4639
+Response—available replies,Rejected,All | WGI-I,15,97,15.4639
+Response—specific dispositions only,Rejected,All | WGI-I,15,51,29.4118
+Response—all comments,Clarified,All | WGI-I,0,97,0.0
+Response—available replies,Clarified,All | WGI-I,0,97,0.0
+Response—all comments,Acknowledged,All | WGI-I,0,97,0.0
+Response—available replies,Acknowledged,All | WGI-I,0,97,0.0
+Response—all comments,Generic revision,All | WGI-I,10,97,10.3093
+Response—available replies,Generic revision,All | WGI-I,10,97,10.3093
+Response—all comments,Cross-reference,All | WGI-I,4,97,4.1237
+Response—available replies,Cross-reference,All | WGI-I,4,97,4.1237
+Response—all comments,Not applicable,All | WGI-I,31,97,31.9588
+Response—available replies,Not applicable,All | WGI-I,31,97,31.9588
+Response—all comments,Unavailable,All | WGI-I,0,97,0.0
+Response—all comments,Indeterminate,All | WGI-I,1,97,1.0309
+Response—available replies,Indeterminate,All | WGI-I,1,97,1.0309
+Coding uncertainty,Low,All | WGI-I,65,97,67.0103
+Coding uncertainty,Medium,All | WGI-I,29,97,29.8969
+Coding uncertainty,High,All | WGI-I,3,97,3.0928
+Representative claim,Explicit,All | WGI-I,0,97,0.0
+Representative claim,Absent,All | WGI-I,97,97,100.0
+Representative claim,Unclear,All | WGI-I,0,97,0.0
+Coverage,Coded comments,All | WGI-F,47,47,100.0
+Coverage,At least one priority,All | WGI-F,8,47,17.0213
+Primary topic,Physical climate science,All | WGI-F,22,47,46.8085
+Primary topic,Scientific methodology,All | WGI-F,9,47,19.1489
+Primary topic,Vulnerability and impacts,All | WGI-F,0,47,0.0
+Primary topic,Adaptation,All | WGI-F,2,47,4.2553
+Primary topic,Mitigation,All | WGI-F,1,47,2.1277
+Primary topic,Equity,All | WGI-F,0,47,0.0
+Primary topic,Development,All | WGI-F,0,47,0.0
+Primary topic,Finance,All | WGI-F,0,47,0.0
+Primary topic,Technology,All | WGI-F,0,47,0.0
+Primary topic,Knowledge inclusion,All | WGI-F,2,47,4.2553
+Primary topic,Institutional procedure,All | WGI-F,1,47,2.1277
+Primary topic,Editorial,All | WGI-F,9,47,19.1489
+Primary topic,Other / insufficient context,All | WGI-F,1,47,2.1277
+Justification,Scientific,All | WGI-F,15,47,31.9149
+Justification,Methodological,All | WGI-F,8,47,17.0213
+Justification,Epistemic uncertainty,All | WGI-F,6,47,12.766
+Justification,Procedural,All | WGI-F,18,47,38.2979
+Justification,Developmental,All | WGI-F,0,47,0.0
+Justification,Political or normative,All | WGI-F,1,47,2.1277
+Justification,Communicative,All | WGI-F,29,47,61.7021
+Justification,Unspecified,All | WGI-F,3,47,6.383
+Priority,P01 Equity and historical responsibility,All | WGI-F,0,47,0.0
+Priority,P02 Differentiation,All | WGI-F,0,47,0.0
+Priority,P03 Development and poverty,All | WGI-F,0,47,0.0
+Priority,P04 Climate finance,All | WGI-F,0,47,0.0
+Priority,P05 Technology transfer,All | WGI-F,0,47,0.0
+Priority,P06 Capacity building,All | WGI-F,0,47,0.0
+Priority,P07 Adaptation,All | WGI-F,2,47,4.2553
+Priority,P08 Loss and damage,All | WGI-F,0,47,0.0
+Priority,P09 Mitigation ambition,All | WGI-F,4,47,8.5106
+Priority,P10 Differential vulnerability,All | WGI-F,0,47,0.0
+Priority,P11 Knowledge inclusion,All | WGI-F,2,47,4.2553
+Priority,P12 Just transition and feasibility,All | WGI-F,0,47,0.0
+Priority direction,Advances,All | WGI-F,4,8,50.0
+Priority direction,Qualifies,All | WGI-F,4,8,50.0
+Priority direction,Opposes,All | WGI-F,0,8,0.0
+Priority direction,Neutral,All | WGI-F,0,8,0.0
+Priority direction,Unclear,All | WGI-F,0,8,0.0
+Priority direction,Neutral / Unclear,All | WGI-F,0,8,0.0
+Response—all comments,Accepted,All | WGI-F,0,47,0.0
+Response—available replies,Accepted,All | WGI-F,0,0,
+Response—specific dispositions only,Accepted,All | WGI-F,0,0,
+Response—all comments,Partially accepted,All | WGI-F,0,47,0.0
+Response—available replies,Partially accepted,All | WGI-F,0,0,
+Response—specific dispositions only,Partially accepted,All | WGI-F,0,0,
+Response—all comments,Rejected,All | WGI-F,0,47,0.0
+Response—available replies,Rejected,All | WGI-F,0,0,
+Response—specific dispositions only,Rejected,All | WGI-F,0,0,
+Response—all comments,Clarified,All | WGI-F,0,47,0.0
+Response—available replies,Clarified,All | WGI-F,0,0,
+Response—all comments,Acknowledged,All | WGI-F,0,47,0.0
+Response—available replies,Acknowledged,All | WGI-F,0,0,
+Response—all comments,Generic revision,All | WGI-F,0,47,0.0
+Response—available replies,Generic revision,All | WGI-F,0,0,
+Response—all comments,Cross-reference,All | WGI-F,0,47,0.0
+Response—available replies,Cross-reference,All | WGI-F,0,0,
+Response—all comments,Not applicable,All | WGI-F,0,47,0.0
+Response—available replies,Not applicable,All | WGI-F,0,0,
+Response—all comments,Unavailable,All | WGI-F,47,47,100.0
+Response—all comments,Indeterminate,All | WGI-F,0,47,0.0
+Response—available replies,Indeterminate,All | WGI-F,0,0,
+Coding uncertainty,Low,All | WGI-F,42,47,89.3617
+Coding uncertainty,Medium,All | WGI-F,4,47,8.5106
+Coding uncertainty,High,All | WGI-F,1,47,2.1277
+Representative claim,Explicit,All | WGI-F,0,47,0.0
+Representative claim,Absent,All | WGI-F,47,47,100.0
+Representative claim,Unclear,All | WGI-F,0,47,0.0
+Coverage,Coded comments,All | WGII-I,96,96,100.0
+Coverage,At least one priority,All | WGII-I,34,96,35.4167
+Primary topic,Physical climate science,All | WGII-I,0,96,0.0
+Primary topic,Scientific methodology,All | WGII-I,5,96,5.2083
+Primary topic,Vulnerability and impacts,All | WGII-I,44,96,45.8333
+Primary topic,Adaptation,All | WGII-I,16,96,16.6667
+Primary topic,Mitigation,All | WGII-I,1,96,1.0417
+Primary topic,Equity,All | WGII-I,0,96,0.0
+Primary topic,Development,All | WGII-I,1,96,1.0417
+Primary topic,Finance,All | WGII-I,1,96,1.0417
+Primary topic,Technology,All | WGII-I,0,96,0.0
+Primary topic,Knowledge inclusion,All | WGII-I,2,96,2.0833
+Primary topic,Institutional procedure,All | WGII-I,8,96,8.3333
+Primary topic,Editorial,All | WGII-I,17,96,17.7083
+Primary topic,Other / insufficient context,All | WGII-I,1,96,1.0417
+Justification,Scientific,All | WGII-I,29,96,30.2083
+Justification,Methodological,All | WGII-I,9,96,9.375
+Justification,Epistemic uncertainty,All | WGII-I,17,96,17.7083
+Justification,Procedural,All | WGII-I,31,96,32.2917
+Justification,Developmental,All | WGII-I,3,96,3.125
+Justification,Political or normative,All | WGII-I,3,96,3.125
+Justification,Communicative,All | WGII-I,31,96,32.2917
+Justification,Unspecified,All | WGII-I,18,96,18.75
+Priority,P01 Equity and historical responsibility,All | WGII-I,0,96,0.0
+Priority,P02 Differentiation,All | WGII-I,0,96,0.0
+Priority,P03 Development and poverty,All | WGII-I,2,96,2.0833
+Priority,P04 Climate finance,All | WGII-I,1,96,1.0417
+Priority,P05 Technology transfer,All | WGII-I,0,96,0.0
+Priority,P06 Capacity building,All | WGII-I,1,96,1.0417
+Priority,P07 Adaptation,All | WGII-I,19,96,19.7917
+Priority,P08 Loss and damage,All | WGII-I,3,96,3.125
+Priority,P09 Mitigation ambition,All | WGII-I,3,96,3.125
+Priority,P10 Differential vulnerability,All | WGII-I,4,96,4.1667
+Priority,P11 Knowledge inclusion,All | WGII-I,6,96,6.25
+Priority,P12 Just transition and feasibility,All | WGII-I,0,96,0.0
+Priority direction,Advances,All | WGII-I,24,39,61.5385
+Priority direction,Qualifies,All | WGII-I,15,39,38.4615
+Priority direction,Opposes,All | WGII-I,0,39,0.0
+Priority direction,Neutral,All | WGII-I,0,39,0.0
+Priority direction,Unclear,All | WGII-I,0,39,0.0
+Priority direction,Neutral / Unclear,All | WGII-I,0,39,0.0
+Response—all comments,Accepted,All | WGII-I,24,96,25.0
+Response—available replies,Accepted,All | WGII-I,24,96,25.0
+Response—specific dispositions only,Accepted,All | WGII-I,24,48,50.0
+Response—all comments,Partially accepted,All | WGII-I,16,96,16.6667
+Response—available replies,Partially accepted,All | WGII-I,16,96,16.6667
+Response—specific dispositions only,Partially accepted,All | WGII-I,16,48,33.3333
+Response—all comments,Rejected,All | WGII-I,8,96,8.3333
+Response—available replies,Rejected,All | WGII-I,8,96,8.3333
+Response—specific dispositions only,Rejected,All | WGII-I,8,48,16.6667
+Response—all comments,Clarified,All | WGII-I,1,96,1.0417
+Response—available replies,Clarified,All | WGII-I,1,96,1.0417
+Response—all comments,Acknowledged,All | WGII-I,1,96,1.0417
+Response—available replies,Acknowledged,All | WGII-I,1,96,1.0417
+Response—all comments,Generic revision,All | WGII-I,29,96,30.2083
+Response—available replies,Generic revision,All | WGII-I,29,96,30.2083
+Response—all comments,Cross-reference,All | WGII-I,0,96,0.0
+Response—available replies,Cross-reference,All | WGII-I,0,96,0.0
+Response—all comments,Not applicable,All | WGII-I,15,96,15.625
+Response—available replies,Not applicable,All | WGII-I,15,96,15.625
+Response—all comments,Unavailable,All | WGII-I,0,96,0.0
+Response—all comments,Indeterminate,All | WGII-I,2,96,2.0833
+Response—available replies,Indeterminate,All | WGII-I,2,96,2.0833
+Coding uncertainty,Low,All | WGII-I,49,96,51.0417
+Coding uncertainty,Medium,All | WGII-I,47,96,48.9583
+Coding uncertainty,High,All | WGII-I,0,96,0.0
+Representative claim,Explicit,All | WGII-I,0,96,0.0
+Representative claim,Absent,All | WGII-I,96,96,100.0
+Representative claim,Unclear,All | WGII-I,0,96,0.0
+Coverage,Coded comments,All | WGIII-I,57,57,100.0
+Coverage,At least one priority,All | WGIII-I,24,57,42.1053
+Primary topic,Physical climate science,All | WGIII-I,0,57,0.0
+Primary topic,Scientific methodology,All | WGIII-I,6,57,10.5263
+Primary topic,Vulnerability and impacts,All | WGIII-I,0,57,0.0
+Primary topic,Adaptation,All | WGIII-I,1,57,1.7544
+Primary topic,Mitigation,All | WGIII-I,31,57,54.386
+Primary topic,Equity,All | WGIII-I,3,57,5.2632
+Primary topic,Development,All | WGIII-I,1,57,1.7544
+Primary topic,Finance,All | WGIII-I,0,57,0.0
+Primary topic,Technology,All | WGIII-I,7,57,12.2807
+Primary topic,Knowledge inclusion,All | WGIII-I,0,57,0.0
+Primary topic,Institutional procedure,All | WGIII-I,2,57,3.5088
+Primary topic,Editorial,All | WGIII-I,6,57,10.5263
+Primary topic,Other / insufficient context,All | WGIII-I,0,57,0.0
+Justification,Scientific,All | WGIII-I,34,57,59.6491
+Justification,Methodological,All | WGIII-I,3,57,5.2632
+Justification,Epistemic uncertainty,All | WGIII-I,3,57,5.2632
+Justification,Procedural,All | WGIII-I,21,57,36.8421
+Justification,Developmental,All | WGIII-I,8,57,14.0351
+Justification,Political or normative,All | WGIII-I,5,57,8.7719
+Justification,Communicative,All | WGIII-I,19,57,33.3333
+Justification,Unspecified,All | WGIII-I,2,57,3.5088
+Priority,P01 Equity and historical responsibility,All | WGIII-I,0,57,0.0
+Priority,P02 Differentiation,All | WGIII-I,8,57,14.0351
+Priority,P03 Development and poverty,All | WGIII-I,3,57,5.2632
+Priority,P04 Climate finance,All | WGIII-I,0,57,0.0
+Priority,P05 Technology transfer,All | WGIII-I,2,57,3.5088
+Priority,P06 Capacity building,All | WGIII-I,1,57,1.7544
+Priority,P07 Adaptation,All | WGIII-I,1,57,1.7544
+Priority,P08 Loss and damage,All | WGIII-I,0,57,0.0
+Priority,P09 Mitigation ambition,All | WGIII-I,11,57,19.2982
+Priority,P10 Differential vulnerability,All | WGIII-I,0,57,0.0
+Priority,P11 Knowledge inclusion,All | WGIII-I,0,57,0.0
+Priority,P12 Just transition and feasibility,All | WGIII-I,4,57,7.0175
+Priority direction,Advances,All | WGIII-I,23,30,76.6667
+Priority direction,Qualifies,All | WGIII-I,7,30,23.3333
+Priority direction,Opposes,All | WGIII-I,0,30,0.0
+Priority direction,Neutral,All | WGIII-I,0,30,0.0
+Priority direction,Unclear,All | WGIII-I,0,30,0.0
+Priority direction,Neutral / Unclear,All | WGIII-I,0,30,0.0
+Response—all comments,Accepted,All | WGIII-I,3,57,5.2632
+Response—available replies,Accepted,All | WGIII-I,3,57,5.2632
+Response—specific dispositions only,Accepted,All | WGIII-I,3,5,60.0
+Response—all comments,Partially accepted,All | WGIII-I,2,57,3.5088
+Response—available replies,Partially accepted,All | WGIII-I,2,57,3.5088
+Response—specific dispositions only,Partially accepted,All | WGIII-I,2,5,40.0
+Response—all comments,Rejected,All | WGIII-I,0,57,0.0
+Response—available replies,Rejected,All | WGIII-I,0,57,0.0
+Response—specific dispositions only,Rejected,All | WGIII-I,0,5,0.0
+Response—all comments,Clarified,All | WGIII-I,0,57,0.0
+Response—available replies,Clarified,All | WGIII-I,0,57,0.0
+Response—all comments,Acknowledged,All | WGIII-I,3,57,5.2632
+Response—available replies,Acknowledged,All | WGIII-I,3,57,5.2632
+Response—all comments,Generic revision,All | WGIII-I,49,57,85.9649
+Response—available replies,Generic revision,All | WGIII-I,49,57,85.9649
+Response—all comments,Cross-reference,All | WGIII-I,0,57,0.0
+Response—available replies,Cross-reference,All | WGIII-I,0,57,0.0
+Response—all comments,Not applicable,All | WGIII-I,0,57,0.0
+Response—available replies,Not applicable,All | WGIII-I,0,57,0.0
+Response—all comments,Unavailable,All | WGIII-I,0,57,0.0
+Response—all comments,Indeterminate,All | WGIII-I,0,57,0.0
+Response—available replies,Indeterminate,All | WGIII-I,0,57,0.0
+Coding uncertainty,Low,All | WGIII-I,37,57,64.9123
+Coding uncertainty,Medium,All | WGIII-I,20,57,35.0877
+Coding uncertainty,High,All | WGIII-I,0,57,0.0
+Representative claim,Explicit,All | WGIII-I,0,57,0.0
+Representative claim,Absent,All | WGIII-I,57,57,100.0
+Representative claim,Unclear,All | WGIII-I,0,57,0.0
+Coverage,Coded comments,All | WGIII-F,108,108,100.0
+Coverage,At least one priority,All | WGIII-F,46,108,42.5926
+Primary topic,Physical climate science,All | WGIII-F,0,108,0.0
+Primary topic,Scientific methodology,All | WGIII-F,9,108,8.3333
+Primary topic,Vulnerability and impacts,All | WGIII-F,0,108,0.0
+Primary topic,Adaptation,All | WGIII-F,1,108,0.9259
+Primary topic,Mitigation,All | WGIII-F,40,108,37.037
+Primary topic,Equity,All | WGIII-F,6,108,5.5556
+Primary topic,Development,All | WGIII-F,4,108,3.7037
+Primary topic,Finance,All | WGIII-F,6,108,5.5556
+Primary topic,Technology,All | WGIII-F,17,108,15.7407
+Primary topic,Knowledge inclusion,All | WGIII-F,0,108,0.0
+Primary topic,Institutional procedure,All | WGIII-F,6,108,5.5556
+Primary topic,Editorial,All | WGIII-F,3,108,2.7778
+Primary topic,Other / insufficient context,All | WGIII-F,16,108,14.8148
+Justification,Scientific,All | WGIII-F,67,108,62.037
+Justification,Methodological,All | WGIII-F,15,108,13.8889
+Justification,Epistemic uncertainty,All | WGIII-F,30,108,27.7778
+Justification,Procedural,All | WGIII-F,76,108,70.3704
+Justification,Developmental,All | WGIII-F,14,108,12.963
+Justification,Political or normative,All | WGIII-F,5,108,4.6296
+Justification,Communicative,All | WGIII-F,27,108,25.0
+Justification,Unspecified,All | WGIII-F,0,108,0.0
+Priority,P01 Equity and historical responsibility,All | WGIII-F,9,108,8.3333
+Priority,P02 Differentiation,All | WGIII-F,14,108,12.963
+Priority,P03 Development and poverty,All | WGIII-F,5,108,4.6296
+Priority,P04 Climate finance,All | WGIII-F,10,108,9.2593
+Priority,P05 Technology transfer,All | WGIII-F,7,108,6.4815
+Priority,P06 Capacity building,All | WGIII-F,4,108,3.7037
+Priority,P07 Adaptation,All | WGIII-F,1,108,0.9259
+Priority,P08 Loss and damage,All | WGIII-F,0,108,0.0
+Priority,P09 Mitigation ambition,All | WGIII-F,20,108,18.5185
+Priority,P10 Differential vulnerability,All | WGIII-F,1,108,0.9259
+Priority,P11 Knowledge inclusion,All | WGIII-F,2,108,1.8519
+Priority,P12 Just transition and feasibility,All | WGIII-F,10,108,9.2593
+Priority direction,Advances,All | WGIII-F,47,83,56.6265
+Priority direction,Qualifies,All | WGIII-F,36,83,43.3735
+Priority direction,Opposes,All | WGIII-F,0,83,0.0
+Priority direction,Neutral,All | WGIII-F,0,83,0.0
+Priority direction,Unclear,All | WGIII-F,0,83,0.0
+Priority direction,Neutral / Unclear,All | WGIII-F,0,83,0.0
+Response—all comments,Accepted,All | WGIII-F,0,108,0.0
+Response—available replies,Accepted,All | WGIII-F,0,0,
+Response—specific dispositions only,Accepted,All | WGIII-F,0,0,
+Response—all comments,Partially accepted,All | WGIII-F,0,108,0.0
+Response—available replies,Partially accepted,All | WGIII-F,0,0,
+Response—specific dispositions only,Partially accepted,All | WGIII-F,0,0,
+Response—all comments,Rejected,All | WGIII-F,0,108,0.0
+Response—available replies,Rejected,All | WGIII-F,0,0,
+Response—specific dispositions only,Rejected,All | WGIII-F,0,0,
+Response—all comments,Clarified,All | WGIII-F,0,108,0.0
+Response—available replies,Clarified,All | WGIII-F,0,0,
+Response—all comments,Acknowledged,All | WGIII-F,0,108,0.0
+Response—available replies,Acknowledged,All | WGIII-F,0,0,
+Response—all comments,Generic revision,All | WGIII-F,0,108,0.0
+Response—available replies,Generic revision,All | WGIII-F,0,0,
+Response—all comments,Cross-reference,All | WGIII-F,0,108,0.0
+Response—available replies,Cross-reference,All | WGIII-F,0,0,
+Response—all comments,Not applicable,All | WGIII-F,0,108,0.0
+Response—available replies,Not applicable,All | WGIII-F,0,0,
+Response—all comments,Unavailable,All | WGIII-F,108,108,100.0
+Response—all comments,Indeterminate,All | WGIII-F,0,108,0.0
+Response—available replies,Indeterminate,All | WGIII-F,0,0,
+Coding uncertainty,Low,All | WGIII-F,78,108,72.2222
+Coding uncertainty,Medium,All | WGIII-F,28,108,25.9259
+Coding uncertainty,High,All | WGIII-F,2,108,1.8519
+Representative claim,Explicit,All | WGIII-F,0,108,0.0
+Representative claim,Absent,All | WGIII-F,108,108,100.0
+Representative claim,Unclear,All | WGIII-F,0,108,0.0
+Coverage,Coded comments,Government | All,182,182,100.0
+Coverage,At least one priority,Government | All,68,182,37.3626
+Primary topic,Physical climate science,Government | All,22,182,12.0879
+Primary topic,Scientific methodology,Government | All,20,182,10.989
+Primary topic,Vulnerability and impacts,Government | All,5,182,2.7473
+Primary topic,Adaptation,Government | All,5,182,2.7473
+Primary topic,Mitigation,Government | All,46,182,25.2747
+Primary topic,Equity,Government | All,8,182,4.3956
+Primary topic,Development,Government | All,4,182,2.1978
+Primary topic,Finance,Government | All,7,182,3.8462
+Primary topic,Technology,Government | All,19,182,10.4396
+Primary topic,Knowledge inclusion,Government | All,2,182,1.0989
+Primary topic,Institutional procedure,Government | All,11,182,6.044
+Primary topic,Editorial,Government | All,16,182,8.7912
+Primary topic,Other / insufficient context,Government | All,17,182,9.3407
+Justification,Scientific,Government | All,89,182,48.9011
+Justification,Methodological,Government | All,23,182,12.6374
+Justification,Epistemic uncertainty,Government | All,38,182,20.8791
+Justification,Procedural,Government | All,109,182,59.8901
+Justification,Developmental,Government | All,17,182,9.3407
+Justification,Political or normative,Government | All,9,182,4.9451
+Justification,Communicative,Government | All,69,182,37.9121
+Justification,Unspecified,Government | All,5,182,2.7473
+Priority,P01 Equity and historical responsibility,Government | All,9,182,4.9451
+Priority,P02 Differentiation,Government | All,18,182,9.8901
+Priority,P03 Development and poverty,Government | All,5,182,2.7473
+Priority,P04 Climate finance,Government | All,11,182,6.044
+Priority,P05 Technology transfer,Government | All,9,182,4.9451
+Priority,P06 Capacity building,Government | All,4,182,2.1978
+Priority,P07 Adaptation,Government | All,7,182,3.8462
+Priority,P08 Loss and damage,Government | All,1,182,0.5495
+Priority,P09 Mitigation ambition,Government | All,29,182,15.9341
+Priority,P10 Differential vulnerability,Government | All,1,182,0.5495
+Priority,P11 Knowledge inclusion,Government | All,4,182,2.1978
+Priority,P12 Just transition and feasibility,Government | All,10,182,5.4945
+Priority direction,Advances,Government | All,64,108,59.2593
+Priority direction,Qualifies,Government | All,44,108,40.7407
+Priority direction,Opposes,Government | All,0,108,0.0
+Priority direction,Neutral,Government | All,0,108,0.0
+Priority direction,Unclear,Government | All,0,108,0.0
+Priority direction,Neutral / Unclear,Government | All,0,108,0.0
+Response—all comments,Accepted,Government | All,8,182,4.3956
+Response—available replies,Accepted,Government | All,8,27,29.6296
+Response—specific dispositions only,Accepted,Government | All,8,12,66.6667
+Response—all comments,Partially accepted,Government | All,3,182,1.6484
+Response—available replies,Partially accepted,Government | All,3,27,11.1111
+Response—specific dispositions only,Partially accepted,Government | All,3,12,25.0
+Response—all comments,Rejected,Government | All,1,182,0.5495
+Response—available replies,Rejected,Government | All,1,27,3.7037
+Response—specific dispositions only,Rejected,Government | All,1,12,8.3333
+Response—all comments,Clarified,Government | All,0,182,0.0
+Response—available replies,Clarified,Government | All,0,27,0.0
+Response—all comments,Acknowledged,Government | All,0,182,0.0
+Response—available replies,Acknowledged,Government | All,0,27,0.0
+Response—all comments,Generic revision,Government | All,15,182,8.2418
+Response—available replies,Generic revision,Government | All,15,27,55.5556
+Response—all comments,Cross-reference,Government | All,0,182,0.0
+Response—available replies,Cross-reference,Government | All,0,27,0.0
+Response—all comments,Not applicable,Government | All,0,182,0.0
+Response—available replies,Not applicable,Government | All,0,27,0.0
+Response—all comments,Unavailable,Government | All,155,182,85.1648
+Response—all comments,Indeterminate,Government | All,0,182,0.0
+Response—available replies,Indeterminate,Government | All,0,27,0.0
+Coding uncertainty,Low,Government | All,135,182,74.1758
+Coding uncertainty,Medium,Government | All,44,182,24.1758
+Coding uncertainty,High,Government | All,3,182,1.6484
+Representative claim,Explicit,Government | All,0,182,0.0
+Representative claim,Absent,Government | All,182,182,100.0
+Representative claim,Unclear,Government | All,0,182,0.0
+Coverage,Coded comments,Government | WGI-F,47,47,100.0
+Coverage,At least one priority,Government | WGI-F,8,47,17.0213
+Primary topic,Physical climate science,Government | WGI-F,22,47,46.8085
+Primary topic,Scientific methodology,Government | WGI-F,9,47,19.1489
+Primary topic,Vulnerability and impacts,Government | WGI-F,0,47,0.0
+Primary topic,Adaptation,Government | WGI-F,2,47,4.2553
+Primary topic,Mitigation,Government | WGI-F,1,47,2.1277
+Primary topic,Equity,Government | WGI-F,0,47,0.0
+Primary topic,Development,Government | WGI-F,0,47,0.0
+Primary topic,Finance,Government | WGI-F,0,47,0.0
+Primary topic,Technology,Government | WGI-F,0,47,0.0
+Primary topic,Knowledge inclusion,Government | WGI-F,2,47,4.2553
+Primary topic,Institutional procedure,Government | WGI-F,1,47,2.1277
+Primary topic,Editorial,Government | WGI-F,9,47,19.1489
+Primary topic,Other / insufficient context,Government | WGI-F,1,47,2.1277
+Justification,Scientific,Government | WGI-F,15,47,31.9149
+Justification,Methodological,Government | WGI-F,8,47,17.0213
+Justification,Epistemic uncertainty,Government | WGI-F,6,47,12.766
+Justification,Procedural,Government | WGI-F,18,47,38.2979
+Justification,Developmental,Government | WGI-F,0,47,0.0
+Justification,Political or normative,Government | WGI-F,1,47,2.1277
+Justification,Communicative,Government | WGI-F,29,47,61.7021
+Justification,Unspecified,Government | WGI-F,3,47,6.383
+Priority,P01 Equity and historical responsibility,Government | WGI-F,0,47,0.0
+Priority,P02 Differentiation,Government | WGI-F,0,47,0.0
+Priority,P03 Development and poverty,Government | WGI-F,0,47,0.0
+Priority,P04 Climate finance,Government | WGI-F,0,47,0.0
+Priority,P05 Technology transfer,Government | WGI-F,0,47,0.0
+Priority,P06 Capacity building,Government | WGI-F,0,47,0.0
+Priority,P07 Adaptation,Government | WGI-F,2,47,4.2553
+Priority,P08 Loss and damage,Government | WGI-F,0,47,0.0
+Priority,P09 Mitigation ambition,Government | WGI-F,4,47,8.5106
+Priority,P10 Differential vulnerability,Government | WGI-F,0,47,0.0
+Priority,P11 Knowledge inclusion,Government | WGI-F,2,47,4.2553
+Priority,P12 Just transition and feasibility,Government | WGI-F,0,47,0.0
+Priority direction,Advances,Government | WGI-F,4,8,50.0
+Priority direction,Qualifies,Government | WGI-F,4,8,50.0
+Priority direction,Opposes,Government | WGI-F,0,8,0.0
+Priority direction,Neutral,Government | WGI-F,0,8,0.0
+Priority direction,Unclear,Government | WGI-F,0,8,0.0
+Priority direction,Neutral / Unclear,Government | WGI-F,0,8,0.0
+Response—all comments,Accepted,Government | WGI-F,0,47,0.0
+Response—available replies,Accepted,Government | WGI-F,0,0,
+Response—specific dispositions only,Accepted,Government | WGI-F,0,0,
+Response—all comments,Partially accepted,Government | WGI-F,0,47,0.0
+Response—available replies,Partially accepted,Government | WGI-F,0,0,
+Response—specific dispositions only,Partially accepted,Government | WGI-F,0,0,
+Response—all comments,Rejected,Government | WGI-F,0,47,0.0
+Response—available replies,Rejected,Government | WGI-F,0,0,
+Response—specific dispositions only,Rejected,Government | WGI-F,0,0,
+Response—all comments,Clarified,Government | WGI-F,0,47,0.0
+Response—available replies,Clarified,Government | WGI-F,0,0,
+Response—all comments,Acknowledged,Government | WGI-F,0,47,0.0
+Response—available replies,Acknowledged,Government | WGI-F,0,0,
+Response—all comments,Generic revision,Government | WGI-F,0,47,0.0
+Response—available replies,Generic revision,Government | WGI-F,0,0,
+Response—all comments,Cross-reference,Government | WGI-F,0,47,0.0
+Response—available replies,Cross-reference,Government | WGI-F,0,0,
+Response—all comments,Not applicable,Government | WGI-F,0,47,0.0
+Response—available replies,Not applicable,Government | WGI-F,0,0,
+Response—all comments,Unavailable,Government | WGI-F,47,47,100.0
+Response—all comments,Indeterminate,Government | WGI-F,0,47,0.0
+Response—available replies,Indeterminate,Government | WGI-F,0,0,
+Coding uncertainty,Low,Government | WGI-F,42,47,89.3617
+Coding uncertainty,Medium,Government | WGI-F,4,47,8.5106
+Coding uncertainty,High,Government | WGI-F,1,47,2.1277
+Representative claim,Explicit,Government | WGI-F,0,47,0.0
+Representative claim,Absent,Government | WGI-F,47,47,100.0
+Representative claim,Unclear,Government | WGI-F,0,47,0.0
+Coverage,Coded comments,Government | WGII-I,16,16,100.0
+Coverage,At least one priority,Government | WGII-I,5,16,31.25
+Primary topic,Physical climate science,Government | WGII-I,0,16,0.0
+Primary topic,Scientific methodology,Government | WGII-I,1,16,6.25
+Primary topic,Vulnerability and impacts,Government | WGII-I,5,16,31.25
+Primary topic,Adaptation,Government | WGII-I,2,16,12.5
+Primary topic,Mitigation,Government | WGII-I,0,16,0.0
+Primary topic,Equity,Government | WGII-I,0,16,0.0
+Primary topic,Development,Government | WGII-I,0,16,0.0
+Primary topic,Finance,Government | WGII-I,1,16,6.25
+Primary topic,Technology,Government | WGII-I,0,16,0.0
+Primary topic,Knowledge inclusion,Government | WGII-I,0,16,0.0
+Primary topic,Institutional procedure,Government | WGII-I,4,16,25.0
+Primary topic,Editorial,Government | WGII-I,3,16,18.75
+Primary topic,Other / insufficient context,Government | WGII-I,0,16,0.0
+Justification,Scientific,Government | WGII-I,4,16,25.0
+Justification,Methodological,Government | WGII-I,0,16,0.0
+Justification,Epistemic uncertainty,Government | WGII-I,2,16,12.5
+Justification,Procedural,Government | WGII-I,10,16,62.5
+Justification,Developmental,Government | WGII-I,0,16,0.0
+Justification,Political or normative,Government | WGII-I,2,16,12.5
+Justification,Communicative,Government | WGII-I,8,16,50.0
+Justification,Unspecified,Government | WGII-I,0,16,0.0
+Priority,P01 Equity and historical responsibility,Government | WGII-I,0,16,0.0
+Priority,P02 Differentiation,Government | WGII-I,0,16,0.0
+Priority,P03 Development and poverty,Government | WGII-I,0,16,0.0
+Priority,P04 Climate finance,Government | WGII-I,1,16,6.25
+Priority,P05 Technology transfer,Government | WGII-I,0,16,0.0
+Priority,P06 Capacity building,Government | WGII-I,0,16,0.0
+Priority,P07 Adaptation,Government | WGII-I,4,16,25.0
+Priority,P08 Loss and damage,Government | WGII-I,1,16,6.25
+Priority,P09 Mitigation ambition,Government | WGII-I,0,16,0.0
+Priority,P10 Differential vulnerability,Government | WGII-I,0,16,0.0
+Priority,P11 Knowledge inclusion,Government | WGII-I,0,16,0.0
+Priority,P12 Just transition and feasibility,Government | WGII-I,0,16,0.0
+Priority direction,Advances,Government | WGII-I,4,6,66.6667
+Priority direction,Qualifies,Government | WGII-I,2,6,33.3333
+Priority direction,Opposes,Government | WGII-I,0,6,0.0
+Priority direction,Neutral,Government | WGII-I,0,6,0.0
+Priority direction,Unclear,Government | WGII-I,0,6,0.0
+Priority direction,Neutral / Unclear,Government | WGII-I,0,6,0.0
+Response—all comments,Accepted,Government | WGII-I,8,16,50.0
+Response—available replies,Accepted,Government | WGII-I,8,16,50.0
+Response—specific dispositions only,Accepted,Government | WGII-I,8,12,66.6667
+Response—all comments,Partially accepted,Government | WGII-I,3,16,18.75
+Response—available replies,Partially accepted,Government | WGII-I,3,16,18.75
+Response—specific dispositions only,Partially accepted,Government | WGII-I,3,12,25.0
+Response—all comments,Rejected,Government | WGII-I,1,16,6.25
+Response—available replies,Rejected,Government | WGII-I,1,16,6.25
+Response—specific dispositions only,Rejected,Government | WGII-I,1,12,8.3333
+Response—all comments,Clarified,Government | WGII-I,0,16,0.0
+Response—available replies,Clarified,Government | WGII-I,0,16,0.0
+Response—all comments,Acknowledged,Government | WGII-I,0,16,0.0
+Response—available replies,Acknowledged,Government | WGII-I,0,16,0.0
+Response—all comments,Generic revision,Government | WGII-I,4,16,25.0
+Response—available replies,Generic revision,Government | WGII-I,4,16,25.0
+Response—all comments,Cross-reference,Government | WGII-I,0,16,0.0
+Response—available replies,Cross-reference,Government | WGII-I,0,16,0.0
+Response—all comments,Not applicable,Government | WGII-I,0,16,0.0
+Response—available replies,Not applicable,Government | WGII-I,0,16,0.0
+Response—all comments,Unavailable,Government | WGII-I,0,16,0.0
+Response—all comments,Indeterminate,Government | WGII-I,0,16,0.0
+Response—available replies,Indeterminate,Government | WGII-I,0,16,0.0
+Coding uncertainty,Low,Government | WGII-I,8,16,50.0
+Coding uncertainty,Medium,Government | WGII-I,8,16,50.0
+Coding uncertainty,High,Government | WGII-I,0,16,0.0
+Representative claim,Explicit,Government | WGII-I,0,16,0.0
+Representative claim,Absent,Government | WGII-I,16,16,100.0
+Representative claim,Unclear,Government | WGII-I,0,16,0.0
+Coverage,Coded comments,Government | WGIII-I,11,11,100.0
+Coverage,At least one priority,Government | WGIII-I,9,11,81.8182
+Primary topic,Physical climate science,Government | WGIII-I,0,11,0.0
+Primary topic,Scientific methodology,Government | WGIII-I,1,11,9.0909
+Primary topic,Vulnerability and impacts,Government | WGIII-I,0,11,0.0
+Primary topic,Adaptation,Government | WGIII-I,0,11,0.0
+Primary topic,Mitigation,Government | WGIII-I,5,11,45.4545
+Primary topic,Equity,Government | WGIII-I,2,11,18.1818
+Primary topic,Development,Government | WGIII-I,0,11,0.0
+Primary topic,Finance,Government | WGIII-I,0,11,0.0
+Primary topic,Technology,Government | WGIII-I,2,11,18.1818
+Primary topic,Knowledge inclusion,Government | WGIII-I,0,11,0.0
+Primary topic,Institutional procedure,Government | WGIII-I,0,11,0.0
+Primary topic,Editorial,Government | WGIII-I,1,11,9.0909
+Primary topic,Other / insufficient context,Government | WGIII-I,0,11,0.0
+Justification,Scientific,Government | WGIII-I,3,11,27.2727
+Justification,Methodological,Government | WGIII-I,0,11,0.0
+Justification,Epistemic uncertainty,Government | WGIII-I,0,11,0.0
+Justification,Procedural,Government | WGIII-I,5,11,45.4545
+Justification,Developmental,Government | WGIII-I,3,11,27.2727
+Justification,Political or normative,Government | WGIII-I,1,11,9.0909
+Justification,Communicative,Government | WGIII-I,5,11,45.4545
+Justification,Unspecified,Government | WGIII-I,2,11,18.1818
+Priority,P01 Equity and historical responsibility,Government | WGIII-I,0,11,0.0
+Priority,P02 Differentiation,Government | WGIII-I,4,11,36.3636
+Priority,P03 Development and poverty,Government | WGIII-I,0,11,0.0
+Priority,P04 Climate finance,Government | WGIII-I,0,11,0.0
+Priority,P05 Technology transfer,Government | WGIII-I,2,11,18.1818
+Priority,P06 Capacity building,Government | WGIII-I,0,11,0.0
+Priority,P07 Adaptation,Government | WGIII-I,0,11,0.0
+Priority,P08 Loss and damage,Government | WGIII-I,0,11,0.0
+Priority,P09 Mitigation ambition,Government | WGIII-I,5,11,45.4545
+Priority,P10 Differential vulnerability,Government | WGIII-I,0,11,0.0
+Priority,P11 Knowledge inclusion,Government | WGIII-I,0,11,0.0
+Priority,P12 Just transition and feasibility,Government | WGIII-I,0,11,0.0
+Priority direction,Advances,Government | WGIII-I,9,11,81.8182
+Priority direction,Qualifies,Government | WGIII-I,2,11,18.1818
+Priority direction,Opposes,Government | WGIII-I,0,11,0.0
+Priority direction,Neutral,Government | WGIII-I,0,11,0.0
+Priority direction,Unclear,Government | WGIII-I,0,11,0.0
+Priority direction,Neutral / Unclear,Government | WGIII-I,0,11,0.0
+Response—all comments,Accepted,Government | WGIII-I,0,11,0.0
+Response—available replies,Accepted,Government | WGIII-I,0,11,0.0
+Response—specific dispositions only,Accepted,Government | WGIII-I,0,0,
+Response—all comments,Partially accepted,Government | WGIII-I,0,11,0.0
+Response—available replies,Partially accepted,Government | WGIII-I,0,11,0.0
+Response—specific dispositions only,Partially accepted,Government | WGIII-I,0,0,
+Response—all comments,Rejected,Government | WGIII-I,0,11,0.0
+Response—available replies,Rejected,Government | WGIII-I,0,11,0.0
+Response—specific dispositions only,Rejected,Government | WGIII-I,0,0,
+Response—all comments,Clarified,Government | WGIII-I,0,11,0.0
+Response—available replies,Clarified,Government | WGIII-I,0,11,0.0
+Response—all comments,Acknowledged,Government | WGIII-I,0,11,0.0
+Response—available replies,Acknowledged,Government | WGIII-I,0,11,0.0
+Response—all comments,Generic revision,Government | WGIII-I,11,11,100.0
+Response—available replies,Generic revision,Government | WGIII-I,11,11,100.0
+Response—all comments,Cross-reference,Government | WGIII-I,0,11,0.0
+Response—available replies,Cross-reference,Government | WGIII-I,0,11,0.0
+Response—all comments,Not applicable,Government | WGIII-I,0,11,0.0
+Response—available replies,Not applicable,Government | WGIII-I,0,11,0.0
+Response—all comments,Unavailable,Government | WGIII-I,0,11,0.0
+Response—all comments,Indeterminate,Government | WGIII-I,0,11,0.0
+Response—available replies,Indeterminate,Government | WGIII-I,0,11,0.0
+Coding uncertainty,Low,Government | WGIII-I,7,11,63.6364
+Coding uncertainty,Medium,Government | WGIII-I,4,11,36.3636
+Coding uncertainty,High,Government | WGIII-I,0,11,0.0
+Representative claim,Explicit,Government | WGIII-I,0,11,0.0
+Representative claim,Absent,Government | WGIII-I,11,11,100.0
+Representative claim,Unclear,Government | WGIII-I,0,11,0.0
+Coverage,Coded comments,Government | WGIII-F,108,108,100.0
+Coverage,At least one priority,Government | WGIII-F,46,108,42.5926
+Primary topic,Physical climate science,Government | WGIII-F,0,108,0.0
+Primary topic,Scientific methodology,Government | WGIII-F,9,108,8.3333
+Primary topic,Vulnerability and impacts,Government | WGIII-F,0,108,0.0
+Primary topic,Adaptation,Government | WGIII-F,1,108,0.9259
+Primary topic,Mitigation,Government | WGIII-F,40,108,37.037
+Primary topic,Equity,Government | WGIII-F,6,108,5.5556
+Primary topic,Development,Government | WGIII-F,4,108,3.7037
+Primary topic,Finance,Government | WGIII-F,6,108,5.5556
+Primary topic,Technology,Government | WGIII-F,17,108,15.7407
+Primary topic,Knowledge inclusion,Government | WGIII-F,0,108,0.0
+Primary topic,Institutional procedure,Government | WGIII-F,6,108,5.5556
+Primary topic,Editorial,Government | WGIII-F,3,108,2.7778
+Primary topic,Other / insufficient context,Government | WGIII-F,16,108,14.8148
+Justification,Scientific,Government | WGIII-F,67,108,62.037
+Justification,Methodological,Government | WGIII-F,15,108,13.8889
+Justification,Epistemic uncertainty,Government | WGIII-F,30,108,27.7778
+Justification,Procedural,Government | WGIII-F,76,108,70.3704
+Justification,Developmental,Government | WGIII-F,14,108,12.963
+Justification,Political or normative,Government | WGIII-F,5,108,4.6296
+Justification,Communicative,Government | WGIII-F,27,108,25.0
+Justification,Unspecified,Government | WGIII-F,0,108,0.0
+Priority,P01 Equity and historical responsibility,Government | WGIII-F,9,108,8.3333
+Priority,P02 Differentiation,Government | WGIII-F,14,108,12.963
+Priority,P03 Development and poverty,Government | WGIII-F,5,108,4.6296
+Priority,P04 Climate finance,Government | WGIII-F,10,108,9.2593
+Priority,P05 Technology transfer,Government | WGIII-F,7,108,6.4815
+Priority,P06 Capacity building,Government | WGIII-F,4,108,3.7037
+Priority,P07 Adaptation,Government | WGIII-F,1,108,0.9259
+Priority,P08 Loss and damage,Government | WGIII-F,0,108,0.0
+Priority,P09 Mitigation ambition,Government | WGIII-F,20,108,18.5185
+Priority,P10 Differential vulnerability,Government | WGIII-F,1,108,0.9259
+Priority,P11 Knowledge inclusion,Government | WGIII-F,2,108,1.8519
+Priority,P12 Just transition and feasibility,Government | WGIII-F,10,108,9.2593
+Priority direction,Advances,Government | WGIII-F,47,83,56.6265
+Priority direction,Qualifies,Government | WGIII-F,36,83,43.3735
+Priority direction,Opposes,Government | WGIII-F,0,83,0.0
+Priority direction,Neutral,Government | WGIII-F,0,83,0.0
+Priority direction,Unclear,Government | WGIII-F,0,83,0.0
+Priority direction,Neutral / Unclear,Government | WGIII-F,0,83,0.0
+Response—all comments,Accepted,Government | WGIII-F,0,108,0.0
+Response—available replies,Accepted,Government | WGIII-F,0,0,
+Response—specific dispositions only,Accepted,Government | WGIII-F,0,0,
+Response—all comments,Partially accepted,Government | WGIII-F,0,108,0.0
+Response—available replies,Partially accepted,Government | WGIII-F,0,0,
+Response—specific dispositions only,Partially accepted,Government | WGIII-F,0,0,
+Response—all comments,Rejected,Government | WGIII-F,0,108,0.0
+Response—available replies,Rejected,Government | WGIII-F,0,0,
+Response—specific dispositions only,Rejected,Government | WGIII-F,0,0,
+Response—all comments,Clarified,Government | WGIII-F,0,108,0.0
+Response—available replies,Clarified,Government | WGIII-F,0,0,
+Response—all comments,Acknowledged,Government | WGIII-F,0,108,0.0
+Response—available replies,Acknowledged,Government | WGIII-F,0,0,
+Response—all comments,Generic revision,Government | WGIII-F,0,108,0.0
+Response—available replies,Generic revision,Government | WGIII-F,0,0,
+Response—all comments,Cross-reference,Government | WGIII-F,0,108,0.0
+Response—available replies,Cross-reference,Government | WGIII-F,0,0,
+Response—all comments,Not applicable,Government | WGIII-F,0,108,0.0
+Response—available replies,Not applicable,Government | WGIII-F,0,0,
+Response—all comments,Unavailable,Government | WGIII-F,108,108,100.0
+Response—all comments,Indeterminate,Government | WGIII-F,0,108,0.0
+Response—available replies,Indeterminate,Government | WGIII-F,0,0,
+Coding uncertainty,Low,Government | WGIII-F,78,108,72.2222
+Coding uncertainty,Medium,Government | WGIII-F,28,108,25.9259
+Coding uncertainty,High,Government | WGIII-F,2,108,1.8519
+Representative claim,Explicit,Government | WGIII-F,0,108,0.0
+Representative claim,Absent,Government | WGIII-F,108,108,100.0
+Representative claim,Unclear,Government | WGIII-F,0,108,0.0
+Coverage,Coded comments,Individual reviewer | All,223,223,100.0
+Coverage,At least one priority,Individual reviewer | All,55,223,24.6637
+Primary topic,Physical climate science,Individual reviewer | All,57,223,25.5605
+Primary topic,Scientific methodology,Individual reviewer | All,22,223,9.8655
+Primary topic,Vulnerability and impacts,Individual reviewer | All,39,223,17.4888
+Primary topic,Adaptation,Individual reviewer | All,18,223,8.0717
+Primary topic,Mitigation,Individual reviewer | All,27,223,12.1076
+Primary topic,Equity,Individual reviewer | All,1,223,0.4484
+Primary topic,Development,Individual reviewer | All,2,223,0.8969
+Primary topic,Finance,Individual reviewer | All,0,223,0.0
+Primary topic,Technology,Individual reviewer | All,5,223,2.2422
+Primary topic,Knowledge inclusion,Individual reviewer | All,5,223,2.2422
+Primary topic,Institutional procedure,Individual reviewer | All,9,223,4.0359
+Primary topic,Editorial,Individual reviewer | All,34,223,15.2466
+Primary topic,Other / insufficient context,Individual reviewer | All,4,223,1.7937
+Justification,Scientific,Individual reviewer | All,104,223,46.6368
+Justification,Methodological,Individual reviewer | All,20,223,8.9686
+Justification,Epistemic uncertainty,Individual reviewer | All,27,223,12.1076
+Justification,Procedural,Individual reviewer | All,69,223,30.9417
+Justification,Developmental,Individual reviewer | All,8,223,3.5874
+Justification,Political or normative,Individual reviewer | All,5,223,2.2422
+Justification,Communicative,Individual reviewer | All,69,223,30.9417
+Justification,Unspecified,Individual reviewer | All,39,223,17.4888
+Priority,P01 Equity and historical responsibility,Individual reviewer | All,0,223,0.0
+Priority,P02 Differentiation,Individual reviewer | All,4,223,1.7937
+Priority,P03 Development and poverty,Individual reviewer | All,5,223,2.2422
+Priority,P04 Climate finance,Individual reviewer | All,0,223,0.0
+Priority,P05 Technology transfer,Individual reviewer | All,0,223,0.0
+Priority,P06 Capacity building,Individual reviewer | All,2,223,0.8969
+Priority,P07 Adaptation,Individual reviewer | All,20,223,8.9686
+Priority,P08 Loss and damage,Individual reviewer | All,3,223,1.3453
+Priority,P09 Mitigation ambition,Individual reviewer | All,12,223,5.3812
+Priority,P10 Differential vulnerability,Individual reviewer | All,4,223,1.7937
+Priority,P11 Knowledge inclusion,Individual reviewer | All,10,223,4.4843
+Priority,P12 Just transition and feasibility,Individual reviewer | All,4,223,1.7937
+Priority direction,Advances,Individual reviewer | All,43,64,67.1875
+Priority direction,Qualifies,Individual reviewer | All,21,64,32.8125
+Priority direction,Opposes,Individual reviewer | All,0,64,0.0
+Priority direction,Neutral,Individual reviewer | All,0,64,0.0
+Priority direction,Unclear,Individual reviewer | All,0,64,0.0
+Priority direction,Neutral / Unclear,Individual reviewer | All,0,64,0.0
+Response—all comments,Accepted,Individual reviewer | All,42,223,18.8341
+Response—available replies,Accepted,Individual reviewer | All,42,223,18.8341
+Response—specific dispositions only,Accepted,Individual reviewer | All,42,92,45.6522
+Response—all comments,Partially accepted,Individual reviewer | All,28,223,12.5561
+Response—available replies,Partially accepted,Individual reviewer | All,28,223,12.5561
+Response—specific dispositions only,Partially accepted,Individual reviewer | All,28,92,30.4348
+Response—all comments,Rejected,Individual reviewer | All,22,223,9.8655
+Response—available replies,Rejected,Individual reviewer | All,22,223,9.8655
+Response—specific dispositions only,Rejected,Individual reviewer | All,22,92,23.913
+Response—all comments,Clarified,Individual reviewer | All,1,223,0.4484
+Response—available replies,Clarified,Individual reviewer | All,1,223,0.4484
+Response—all comments,Acknowledged,Individual reviewer | All,4,223,1.7937
+Response—available replies,Acknowledged,Individual reviewer | All,4,223,1.7937
+Response—all comments,Generic revision,Individual reviewer | All,73,223,32.7354
+Response—available replies,Generic revision,Individual reviewer | All,73,223,32.7354
+Response—all comments,Cross-reference,Individual reviewer | All,4,223,1.7937
+Response—available replies,Cross-reference,Individual reviewer | All,4,223,1.7937
+Response—all comments,Not applicable,Individual reviewer | All,46,223,20.6278
+Response—available replies,Not applicable,Individual reviewer | All,46,223,20.6278
+Response—all comments,Unavailable,Individual reviewer | All,0,223,0.0
+Response—all comments,Indeterminate,Individual reviewer | All,3,223,1.3453
+Response—available replies,Indeterminate,Individual reviewer | All,3,223,1.3453
+Coding uncertainty,Low,Individual reviewer | All,136,223,60.9865
+Coding uncertainty,Medium,Individual reviewer | All,84,223,37.6682
+Coding uncertainty,High,Individual reviewer | All,3,223,1.3453
+Representative claim,Explicit,Individual reviewer | All,0,223,0.0
+Representative claim,Absent,Individual reviewer | All,223,223,100.0
+Representative claim,Unclear,Individual reviewer | All,0,223,0.0
+Coverage,Coded comments,Individual reviewer | WGI-I,97,97,100.0
+Coverage,At least one priority,Individual reviewer | WGI-I,11,97,11.3402
+Primary topic,Physical climate science,Individual reviewer | WGI-I,57,97,58.7629
+Primary topic,Scientific methodology,Individual reviewer | WGI-I,13,97,13.4021
+Primary topic,Vulnerability and impacts,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Adaptation,Individual reviewer | WGI-I,3,97,3.0928
+Primary topic,Mitigation,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Equity,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Development,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Finance,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Technology,Individual reviewer | WGI-I,0,97,0.0
+Primary topic,Knowledge inclusion,Individual reviewer | WGI-I,3,97,3.0928
+Primary topic,Institutional procedure,Individual reviewer | WGI-I,3,97,3.0928
+Primary topic,Editorial,Individual reviewer | WGI-I,15,97,15.4639
+Primary topic,Other / insufficient context,Individual reviewer | WGI-I,3,97,3.0928
+Justification,Scientific,Individual reviewer | WGI-I,48,97,49.4845
+Justification,Methodological,Individual reviewer | WGI-I,8,97,8.2474
+Justification,Epistemic uncertainty,Individual reviewer | WGI-I,9,97,9.2784
+Justification,Procedural,Individual reviewer | WGI-I,32,97,32.9897
+Justification,Developmental,Individual reviewer | WGI-I,0,97,0.0
+Justification,Political or normative,Individual reviewer | WGI-I,0,97,0.0
+Justification,Communicative,Individual reviewer | WGI-I,32,97,32.9897
+Justification,Unspecified,Individual reviewer | WGI-I,21,97,21.6495
+Priority,P01 Equity and historical responsibility,Individual reviewer | WGI-I,0,97,0.0
+Priority,P02 Differentiation,Individual reviewer | WGI-I,0,97,0.0
+Priority,P03 Development and poverty,Individual reviewer | WGI-I,0,97,0.0
+Priority,P04 Climate finance,Individual reviewer | WGI-I,0,97,0.0
+Priority,P05 Technology transfer,Individual reviewer | WGI-I,0,97,0.0
+Priority,P06 Capacity building,Individual reviewer | WGI-I,0,97,0.0
+Priority,P07 Adaptation,Individual reviewer | WGI-I,4,97,4.1237
+Priority,P08 Loss and damage,Individual reviewer | WGI-I,1,97,1.0309
+Priority,P09 Mitigation ambition,Individual reviewer | WGI-I,3,97,3.0928
+Priority,P10 Differential vulnerability,Individual reviewer | WGI-I,0,97,0.0
+Priority,P11 Knowledge inclusion,Individual reviewer | WGI-I,4,97,4.1237
+Priority,P12 Just transition and feasibility,Individual reviewer | WGI-I,0,97,0.0
+Priority direction,Advances,Individual reviewer | WGI-I,9,12,75.0
+Priority direction,Qualifies,Individual reviewer | WGI-I,3,12,25.0
+Priority direction,Opposes,Individual reviewer | WGI-I,0,12,0.0
+Priority direction,Neutral,Individual reviewer | WGI-I,0,12,0.0
+Priority direction,Unclear,Individual reviewer | WGI-I,0,12,0.0
+Priority direction,Neutral / Unclear,Individual reviewer | WGI-I,0,12,0.0
+Response—all comments,Accepted,Individual reviewer | WGI-I,23,97,23.7113
+Response—available replies,Accepted,Individual reviewer | WGI-I,23,97,23.7113
+Response—specific dispositions only,Accepted,Individual reviewer | WGI-I,23,51,45.098
+Response—all comments,Partially accepted,Individual reviewer | WGI-I,13,97,13.4021
+Response—available replies,Partially accepted,Individual reviewer | WGI-I,13,97,13.4021
+Response—specific dispositions only,Partially accepted,Individual reviewer | WGI-I,13,51,25.4902
+Response—all comments,Rejected,Individual reviewer | WGI-I,15,97,15.4639
+Response—available replies,Rejected,Individual reviewer | WGI-I,15,97,15.4639
+Response—specific dispositions only,Rejected,Individual reviewer | WGI-I,15,51,29.4118
+Response—all comments,Clarified,Individual reviewer | WGI-I,0,97,0.0
+Response—available replies,Clarified,Individual reviewer | WGI-I,0,97,0.0
+Response—all comments,Acknowledged,Individual reviewer | WGI-I,0,97,0.0
+Response—available replies,Acknowledged,Individual reviewer | WGI-I,0,97,0.0
+Response—all comments,Generic revision,Individual reviewer | WGI-I,10,97,10.3093
+Response—available replies,Generic revision,Individual reviewer | WGI-I,10,97,10.3093
+Response—all comments,Cross-reference,Individual reviewer | WGI-I,4,97,4.1237
+Response—available replies,Cross-reference,Individual reviewer | WGI-I,4,97,4.1237
+Response—all comments,Not applicable,Individual reviewer | WGI-I,31,97,31.9588
+Response—available replies,Not applicable,Individual reviewer | WGI-I,31,97,31.9588
+Response—all comments,Unavailable,Individual reviewer | WGI-I,0,97,0.0
+Response—all comments,Indeterminate,Individual reviewer | WGI-I,1,97,1.0309
+Response—available replies,Indeterminate,Individual reviewer | WGI-I,1,97,1.0309
+Coding uncertainty,Low,Individual reviewer | WGI-I,65,97,67.0103
+Coding uncertainty,Medium,Individual reviewer | WGI-I,29,97,29.8969
+Coding uncertainty,High,Individual reviewer | WGI-I,3,97,3.0928
+Representative claim,Explicit,Individual reviewer | WGI-I,0,97,0.0
+Representative claim,Absent,Individual reviewer | WGI-I,97,97,100.0
+Representative claim,Unclear,Individual reviewer | WGI-I,0,97,0.0
+Coverage,Coded comments,Individual reviewer | WGII-I,80,80,100.0
+Coverage,At least one priority,Individual reviewer | WGII-I,29,80,36.25
+Primary topic,Physical climate science,Individual reviewer | WGII-I,0,80,0.0
+Primary topic,Scientific methodology,Individual reviewer | WGII-I,4,80,5.0
+Primary topic,Vulnerability and impacts,Individual reviewer | WGII-I,39,80,48.75
+Primary topic,Adaptation,Individual reviewer | WGII-I,14,80,17.5
+Primary topic,Mitigation,Individual reviewer | WGII-I,1,80,1.25
+Primary topic,Equity,Individual reviewer | WGII-I,0,80,0.0
+Primary topic,Development,Individual reviewer | WGII-I,1,80,1.25
+Primary topic,Finance,Individual reviewer | WGII-I,0,80,0.0
+Primary topic,Technology,Individual reviewer | WGII-I,0,80,0.0
+Primary topic,Knowledge inclusion,Individual reviewer | WGII-I,2,80,2.5
+Primary topic,Institutional procedure,Individual reviewer | WGII-I,4,80,5.0
+Primary topic,Editorial,Individual reviewer | WGII-I,14,80,17.5
+Primary topic,Other / insufficient context,Individual reviewer | WGII-I,1,80,1.25
+Justification,Scientific,Individual reviewer | WGII-I,25,80,31.25
+Justification,Methodological,Individual reviewer | WGII-I,9,80,11.25
+Justification,Epistemic uncertainty,Individual reviewer | WGII-I,15,80,18.75
+Justification,Procedural,Individual reviewer | WGII-I,21,80,26.25
+Justification,Developmental,Individual reviewer | WGII-I,3,80,3.75
+Justification,Political or normative,Individual reviewer | WGII-I,1,80,1.25
+Justification,Communicative,Individual reviewer | WGII-I,23,80,28.75
+Justification,Unspecified,Individual reviewer | WGII-I,18,80,22.5
+Priority,P01 Equity and historical responsibility,Individual reviewer | WGII-I,0,80,0.0
+Priority,P02 Differentiation,Individual reviewer | WGII-I,0,80,0.0
+Priority,P03 Development and poverty,Individual reviewer | WGII-I,2,80,2.5
+Priority,P04 Climate finance,Individual reviewer | WGII-I,0,80,0.0
+Priority,P05 Technology transfer,Individual reviewer | WGII-I,0,80,0.0
+Priority,P06 Capacity building,Individual reviewer | WGII-I,1,80,1.25
+Priority,P07 Adaptation,Individual reviewer | WGII-I,15,80,18.75
+Priority,P08 Loss and damage,Individual reviewer | WGII-I,2,80,2.5
+Priority,P09 Mitigation ambition,Individual reviewer | WGII-I,3,80,3.75
+Priority,P10 Differential vulnerability,Individual reviewer | WGII-I,4,80,5.0
+Priority,P11 Knowledge inclusion,Individual reviewer | WGII-I,6,80,7.5
+Priority,P12 Just transition and feasibility,Individual reviewer | WGII-I,0,80,0.0
+Priority direction,Advances,Individual reviewer | WGII-I,20,33,60.6061
+Priority direction,Qualifies,Individual reviewer | WGII-I,13,33,39.3939
+Priority direction,Opposes,Individual reviewer | WGII-I,0,33,0.0
+Priority direction,Neutral,Individual reviewer | WGII-I,0,33,0.0
+Priority direction,Unclear,Individual reviewer | WGII-I,0,33,0.0
+Priority direction,Neutral / Unclear,Individual reviewer | WGII-I,0,33,0.0
+Response—all comments,Accepted,Individual reviewer | WGII-I,16,80,20.0
+Response—available replies,Accepted,Individual reviewer | WGII-I,16,80,20.0
+Response—specific dispositions only,Accepted,Individual reviewer | WGII-I,16,36,44.4444
+Response—all comments,Partially accepted,Individual reviewer | WGII-I,13,80,16.25
+Response—available replies,Partially accepted,Individual reviewer | WGII-I,13,80,16.25
+Response—specific dispositions only,Partially accepted,Individual reviewer | WGII-I,13,36,36.1111
+Response—all comments,Rejected,Individual reviewer | WGII-I,7,80,8.75
+Response—available replies,Rejected,Individual reviewer | WGII-I,7,80,8.75
+Response—specific dispositions only,Rejected,Individual reviewer | WGII-I,7,36,19.4444
+Response—all comments,Clarified,Individual reviewer | WGII-I,1,80,1.25
+Response—available replies,Clarified,Individual reviewer | WGII-I,1,80,1.25
+Response—all comments,Acknowledged,Individual reviewer | WGII-I,1,80,1.25
+Response—available replies,Acknowledged,Individual reviewer | WGII-I,1,80,1.25
+Response—all comments,Generic revision,Individual reviewer | WGII-I,25,80,31.25
+Response—available replies,Generic revision,Individual reviewer | WGII-I,25,80,31.25
+Response—all comments,Cross-reference,Individual reviewer | WGII-I,0,80,0.0
+Response—available replies,Cross-reference,Individual reviewer | WGII-I,0,80,0.0
+Response—all comments,Not applicable,Individual reviewer | WGII-I,15,80,18.75
+Response—available replies,Not applicable,Individual reviewer | WGII-I,15,80,18.75
+Response—all comments,Unavailable,Individual reviewer | WGII-I,0,80,0.0
+Response—all comments,Indeterminate,Individual reviewer | WGII-I,2,80,2.5
+Response—available replies,Indeterminate,Individual reviewer | WGII-I,2,80,2.5
+Coding uncertainty,Low,Individual reviewer | WGII-I,41,80,51.25
+Coding uncertainty,Medium,Individual reviewer | WGII-I,39,80,48.75
+Coding uncertainty,High,Individual reviewer | WGII-I,0,80,0.0
+Representative claim,Explicit,Individual reviewer | WGII-I,0,80,0.0
+Representative claim,Absent,Individual reviewer | WGII-I,80,80,100.0
+Representative claim,Unclear,Individual reviewer | WGII-I,0,80,0.0
+Coverage,Coded comments,Individual reviewer | WGIII-I,46,46,100.0
+Coverage,At least one priority,Individual reviewer | WGIII-I,15,46,32.6087
+Primary topic,Physical climate science,Individual reviewer | WGIII-I,0,46,0.0
+Primary topic,Scientific methodology,Individual reviewer | WGIII-I,5,46,10.8696
+Primary topic,Vulnerability and impacts,Individual reviewer | WGIII-I,0,46,0.0
+Primary topic,Adaptation,Individual reviewer | WGIII-I,1,46,2.1739
+Primary topic,Mitigation,Individual reviewer | WGIII-I,26,46,56.5217
+Primary topic,Equity,Individual reviewer | WGIII-I,1,46,2.1739
+Primary topic,Development,Individual reviewer | WGIII-I,1,46,2.1739
+Primary topic,Finance,Individual reviewer | WGIII-I,0,46,0.0
+Primary topic,Technology,Individual reviewer | WGIII-I,5,46,10.8696
+Primary topic,Knowledge inclusion,Individual reviewer | WGIII-I,0,46,0.0
+Primary topic,Institutional procedure,Individual reviewer | WGIII-I,2,46,4.3478
+Primary topic,Editorial,Individual reviewer | WGIII-I,5,46,10.8696
+Primary topic,Other / insufficient context,Individual reviewer | WGIII-I,0,46,0.0
+Justification,Scientific,Individual reviewer | WGIII-I,31,46,67.3913
+Justification,Methodological,Individual reviewer | WGIII-I,3,46,6.5217
+Justification,Epistemic uncertainty,Individual reviewer | WGIII-I,3,46,6.5217
+Justification,Procedural,Individual reviewer | WGIII-I,16,46,34.7826
+Justification,Developmental,Individual reviewer | WGIII-I,5,46,10.8696
+Justification,Political or normative,Individual reviewer | WGIII-I,4,46,8.6957
+Justification,Communicative,Individual reviewer | WGIII-I,14,46,30.4348
+Justification,Unspecified,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P01 Equity and historical responsibility,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P02 Differentiation,Individual reviewer | WGIII-I,4,46,8.6957
+Priority,P03 Development and poverty,Individual reviewer | WGIII-I,3,46,6.5217
+Priority,P04 Climate finance,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P05 Technology transfer,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P06 Capacity building,Individual reviewer | WGIII-I,1,46,2.1739
+Priority,P07 Adaptation,Individual reviewer | WGIII-I,1,46,2.1739
+Priority,P08 Loss and damage,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P09 Mitigation ambition,Individual reviewer | WGIII-I,6,46,13.0435
+Priority,P10 Differential vulnerability,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P11 Knowledge inclusion,Individual reviewer | WGIII-I,0,46,0.0
+Priority,P12 Just transition and feasibility,Individual reviewer | WGIII-I,4,46,8.6957
+Priority direction,Advances,Individual reviewer | WGIII-I,14,19,73.6842
+Priority direction,Qualifies,Individual reviewer | WGIII-I,5,19,26.3158
+Priority direction,Opposes,Individual reviewer | WGIII-I,0,19,0.0
+Priority direction,Neutral,Individual reviewer | WGIII-I,0,19,0.0
+Priority direction,Unclear,Individual reviewer | WGIII-I,0,19,0.0
+Priority direction,Neutral / Unclear,Individual reviewer | WGIII-I,0,19,0.0
+Response—all comments,Accepted,Individual reviewer | WGIII-I,3,46,6.5217
+Response—available replies,Accepted,Individual reviewer | WGIII-I,3,46,6.5217
+Response—specific dispositions only,Accepted,Individual reviewer | WGIII-I,3,5,60.0
+Response—all comments,Partially accepted,Individual reviewer | WGIII-I,2,46,4.3478
+Response—available replies,Partially accepted,Individual reviewer | WGIII-I,2,46,4.3478
+Response—specific dispositions only,Partially accepted,Individual reviewer | WGIII-I,2,5,40.0
+Response—all comments,Rejected,Individual reviewer | WGIII-I,0,46,0.0
+Response—available replies,Rejected,Individual reviewer | WGIII-I,0,46,0.0
+Response—specific dispositions only,Rejected,Individual reviewer | WGIII-I,0,5,0.0
+Response—all comments,Clarified,Individual reviewer | WGIII-I,0,46,0.0
+Response—available replies,Clarified,Individual reviewer | WGIII-I,0,46,0.0
+Response—all comments,Acknowledged,Individual reviewer | WGIII-I,3,46,6.5217
+Response—available replies,Acknowledged,Individual reviewer | WGIII-I,3,46,6.5217
+Response—all comments,Generic revision,Individual reviewer | WGIII-I,38,46,82.6087
+Response—available replies,Generic revision,Individual reviewer | WGIII-I,38,46,82.6087
+Response—all comments,Cross-reference,Individual reviewer | WGIII-I,0,46,0.0
+Response—available replies,Cross-reference,Individual reviewer | WGIII-I,0,46,0.0
+Response—all comments,Not applicable,Individual reviewer | WGIII-I,0,46,0.0
+Response—available replies,Not applicable,Individual reviewer | WGIII-I,0,46,0.0
+Response—all comments,Unavailable,Individual reviewer | WGIII-I,0,46,0.0
+Response—all comments,Indeterminate,Individual reviewer | WGIII-I,0,46,0.0
+Response—available replies,Indeterminate,Individual reviewer | WGIII-I,0,46,0.0
+Coding uncertainty,Low,Individual reviewer | WGIII-I,30,46,65.2174
+Coding uncertainty,Medium,Individual reviewer | WGIII-I,16,46,34.7826
+Coding uncertainty,High,Individual reviewer | WGIII-I,0,46,0.0
+Representative claim,Explicit,Individual reviewer | WGIII-I,0,46,0.0
+Representative claim,Absent,Individual reviewer | WGIII-I,46,46,100.0
+Representative claim,Unclear,Individual reviewer | WGIII-I,0,46,0.0

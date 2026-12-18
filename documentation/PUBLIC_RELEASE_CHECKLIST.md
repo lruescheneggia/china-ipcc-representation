@@ -1,0 +1,8 @@
+# Before public release
+
+- [ ] Confirm coauthors agree on public release, author order, acknowledgement and scope; check course submission policy/AI disclosure requirements.
+- [ ] Review all provisional qualitative annotations, particularly medium/high flags and case conclusions. If codes change, preserve v1 and issue a new version, re-run statistics and update the paper and reference outputs together. No claim of independent double-coding unless actually performed.
+- [ ] Review source terms for IPCC archive data and ENB text; release only material for which redistribution is appropriate. The separate research archive contains raw text, names and copyrighted source material and is not intended for public upload. The GitHub candidate minimizes redistributing source text but source row IDs can still be linked to public records; check privacy/ethics and institutional guidance before posting. No promise of legal clearance is made.
+- [ ] Review analytic summaries and derived data for third-party material, unpublished coauthor work or personal information. No credentials or conversation logs belong in Git. Choose a license only for original code and data you have authority to license; document third-party terms separately. No license chosen by default.
+- [ ] Complete Section 1 source ledger/data, check final paper tables/denominators/citations against verified outputs, and ensure the manuscript's public claims match this scope.
+- [ ] Run `python reproduce.py`. Commit the candidate files, not local `reproduced/` or raw sources. Tag the exact version when approved. A private repo first is recommended; an immutable archive/DOI can be considered after coauthor and source checks.
