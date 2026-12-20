@@ -1,6 +1,8 @@
-# China, a representative of the Global South within the IPCC?
+# China's Rising Scientific Authority in the IPCC: Implications for Global South Representation
 
-Replication materials for the AR6 written-review and plenary analyses (empirical Sections 2–3). Version 1.0, December 2026. Working term-paper research materials; not a peer-reviewed release.
+Replication materials for the AR6 written-review and plenary analyses (manuscript Sections 4.2–4.3). Version 1.0, December 2026; supplementary documentation updated December 20, 2026. Working term-paper research materials; not a peer-reviewed release.
+
+Working manuscript authors: Aurore Jousseaume de la Bretesche and Leo Ruesche Neggia (order in the shared manuscript). This is a private working repository; no public release or license is implied.
 
 ## Scope and design
 
@@ -22,9 +24,9 @@ This exploratory case study examines how China-attributed scientific and governm
 
 ## Coding and interpretation
 
-`documentation/codebook_v1.csv` and `documentation/priority_definitions_v1.csv` preserve the frozen definitions and exclusion rules. The five theory-informed thematic areas map to P01–P12: distributional equity (P01,P02,P03), means of implementation (P04,P05,P06), climate impacts (P07,P08,P10), mitigation and transition (P09,P12), knowledge inclusion (P11). These identify recurring concerns, not a unified set of preferred policies. The earlier G77/LDC/AOSIS benchmark list is provisional and is not an independent systematically coded constituency benchmark. Section 3 relies on separately articulated positions in the documented cases.
+`documentation/codebook_v1.csv` and `documentation/priority_definitions_v1.csv` preserve the frozen definitions and exclusion rules. The five theory-informed thematic areas map to P01–P12: distributional equity (P01,P02,P03), means of implementation (P04,P05,P06), climate impacts (P07,P08,P10), mitigation and transition (P09,P12), knowledge inclusion (P11). These identify recurring concerns, not a unified set of preferred policies. The earlier G77/LDC/AOSIS benchmark list is provisional and is not an independent systematically coded constituency benchmark. Manuscript Section 4.3 relies on separately articulated positions in the documented cases.
 
-The 8 justification labels are multi-label; percentages need not sum to 100. Primary topic is single-label. Priority directions concern the particular proposition; P09 includes technical threshold and pathway framing, not just advocacy for mitigation ambition. The audit includes a P09-excluded sensitivity check and a known-umbrella-excluded check; neither alters the frozen corpus. Government status is explicit official attribution; the individual category uses the recorded country field and does not establish nationality, affiliation or authorship. Stable source IDs and row numbers locate public records; they are linkable and do not anonymize the reviewers.
+The 13 primary-topic labels are single-label. The 8 justification labels are multi-label; percentages need not sum to 100. Priority directions concern the particular proposition; P09 includes technical threshold and pathway framing, not just advocacy for mitigation ambition. The audit includes a P09-excluded sensitivity check and a known-umbrella-excluded check; neither alters the frozen corpus. Government status is explicit official attribution; the individual category uses the recorded country field and does not establish nationality, affiliation or authorship. Stable source IDs and row numbers locate public records; they are linkable and do not anonymize the reviewers.
 
 LLM-assisted contextual reading produced the saved annotations. Python performs extraction, joins, validation, counting and export, not semantic coding. The frozen 40-comment pilot was reviewed by the researcher; independent double coding and intercoder reliability were not performed. The other classifications and qualitative case annotations are provisional. Exact model build, complete prompt/session log, and sampling settings were not retained in the available files. Regenerating counts from recorded decisions does not establish independent agreement with those decisions; re-running an LLM is not guaranteed to reproduce them. No model calls, API credentials or network access are required for the supplied reproduction scripts.
 
@@ -33,7 +35,11 @@ LLM-assisted contextual reading produced the saved annotations. Python performs 
 - Missing WGII final government review is unobserved, not zero; the WGII and WGIII final SPM drafts were not retrieved. The WGII second-order SPM draft was not inspected. Author replies are unavailable for 155 final review records. Do not equate missing or generic responses with rejection or acceptance.
 - ENB reporting is selective, not a complete transcript. An absent recorded intervention is not evidence that an actor did not advocate an issue. The SR15 locations are historical web section/line references, not PDF page numbers.
 - Parallel alignment is not sufficient evidence of Pitkin-style responsiveness. Bridging requires observable amplification of separately voiced concerns; substitution requires an inadequately responsive representative claim; crowding out requires actual restriction or displacement attributable to China. No direct or exclusive causal effect follows from a change in text. The 12-case matrix preserves interpretive evidence; it is not computationally adjudicated.
-- The complete paper also contains a Section 1 on China's scientific and institutional presence. This package does not independently reproduce authorship, citation-network, modeling or financing data from that section. It does not contain Aurore's underlying working files; see `documentation/SECTION1_CHECKLIST.md` before representing this as replication for the entire paper.
+- The complete paper also contains Section 4.1 on China's scientific and institutional presence. This package does not independently reproduce authorship, citation-network, modeling or financing data from that section. It does not contain Aurore's underlying working files; see `documentation/SECTION1_CHECKLIST.md` before representing this as replication for the entire paper.
+
+## Supplementary tables
+
+[Table A1 (coding framework) and Table A2 (analytical criteria for substantive representation)](documentation/SUPPLEMENTARY_TABLES.md) summarize the manuscript annexes, with links to the frozen operational definitions and case-level evidence. They are documentation only and do not alter the original coding or the 40/365 validation split.
 
 ## Source citations and location
 
@@ -62,4 +68,4 @@ The runner verifies corpus and priority counts, reconstructs the frozen statisti
 
 ## Citation and release
 
-Before publishing, add the agreed author names/order, final title and release/version citation (see `documentation/CITATION_TEMPLATE.md`). Obtain both coauthors' approval and decide on a license for the original code/data only; the candidate deliberately contains no license grant. Do not attach the full research archive to a public release. The checksums in `SHA256SUMS.txt` identify the exact distributed files.
+Before publishing, confirm the final author order, title and release/version citation (see `documentation/CITATION_TEMPLATE.md`). Obtain both coauthors' approval and decide on a license for the original code/data only; the candidate deliberately contains no license grant. Do not attach the full research archive to a public release. The checksums in `SHA256SUMS.txt` identify the exact distributed files.
