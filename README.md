@@ -1,4 +1,4 @@
-# China's Rising Scientific Authority in the IPCC: Implications for Global South Representation
+# China's Rising Scientific Authority in the IPCC: Opportunities for Global South Representation
 
 Replication materials for the AR6 written-review and plenary analyses (manuscript Sections 4.2–4.3). Version 1.0, December 2026; supplementary documentation updated December 20, 2026. Working term-paper research materials; not a peer-reviewed release.
 
